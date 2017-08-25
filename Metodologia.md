@@ -1,4 +1,8 @@
 # Metodologia
+
+O processo utiliza elementos clássicos das metodologias ágeis, como sprints, histórias de usuário, em particular, conceitos dos frameworks SAFe (como épicos) e SCRUM (como as daily meetings). O processo foi adaptado para gerenciar as mudanças de requisitos que geralmente são frequentes em um projeto começando do zero, entretanto alguns artefatos foram mantidos, como o documento de visão.
+
+
 ## Processo
 
 ![](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/processo.png),
