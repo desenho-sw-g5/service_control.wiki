@@ -8,7 +8,7 @@
 
 # 2. Reuniões
 
-As reuniões serão sempre no horário do almoço de terça a sexta e deverão ocorrer pelo menos 2 vezes por semana, reuniões essas sempre que possível com a participação do cliente.
+As reuniões serão sempre no horário do almoço de terça a sexta e deverão ocorrer pelo menos 2 vezes por semana, reuniões essas sempre que possível com a participação do cliente, será utilizado reuniões não-presenciais através do Hangout dependendo da necessidade. 
 
 # 3. Comunicação
 Além das reuniões presenciais, o time irá utilizar de ferramentas de algumas ferramentas de comunicação: 
