@@ -4,7 +4,7 @@
 
 **Product Owner**: Será representado a cada sprint por um membro do grupo. Será responsável por manter o contato com os stakeholders, auxiliando o time na tomada de decisões.
 
-**Time de desenvolvimento**: O time precisa ser auto gerenciável, mas caso esteja divergindo do processo, caberá ao Scrum Master realinhar o time de volta ao processo definido. Executam a sprint, realizando as tarefas determinadas pelo Product Owner para que cada release seja entregue.
+**Time de desenvolvimento**: Cabe ao time executar a sprint, realizando as tarefas determinadas pelo Product Owner para que cada release seja entregue. O time precisa ser auto gerenciável, mas caso esteja divergindo do processo, caberá ao Scrum Master realinhar o time de volta ao processo definido. 
 
 # 2. Reuniões
 
@@ -17,4 +17,4 @@ Além das reuniões presenciais, o time irá utilizar de ferramentas de algumas 
 - **GitHub:** Documentação e controle de versão do projeto;
 - **Slack:** Comunicação fora das reuniões;
 - **Google Hangout:** Realização de reuniões não presenciais;
-- **Trello:** Rastreamento do andamento das atividades.
+- **Trello:** Rastreamento do andamento das atividades do processo.
