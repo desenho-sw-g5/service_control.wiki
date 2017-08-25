@@ -1,6 +1,6 @@
 # Metodologia
 
-O processo utiliza elementos clássicos das metodologias ágeis, como sprints, histórias de usuário, em particular, conceitos dos frameworks SAFe (como épicos) e SCRUM (como as daily meetings). O processo foi adaptado para gerenciar as mudanças de requisitos que geralmente são frequentes em um projeto começando do zero, entretanto alguns artefatos foram mantidos, como o documento de visão.
+A metodologia escolhida pela equipe utiliza elementos ágeis clássicos, como sprints, histórias de usuário, em particular, conceitos dos frameworks SAFe (como épicos) e SCRUM (como as daily meetings). O processo elaborado foi adaptado para gerenciar as mudanças de requisitos que geralmente são frequentes em um projeto começando do zero, entretanto alguns artefatos foram mantidos, como o documento de visão.
 
 
 ## Processo
