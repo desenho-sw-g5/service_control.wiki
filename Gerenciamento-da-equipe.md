@@ -1,5 +1,5 @@
-# 1. Scrum
-Papéis:
+# 1. Papéis Scrum
+
 **Scrum Master**: Será representado a cada sprint por um membro do grupo. Será responsável por garantir o bom andamento da sprint, fazendo o tracking e andamento das atividades, removendo os obstáculos e assegurando que a sprint seja completada.
 
 **Product Owner**: Será representado a cada sprint por um membro do grupo. Será responsável por manter o contato com os stakeholders, auxiliando o time na tomada de decisões.
