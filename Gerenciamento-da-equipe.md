@@ -13,8 +13,8 @@ As reuniões serão sempre no horário do almoço, exceto nas segundas e deverã
 # 3. Comunicação
 Além das reuniões presenciais, o time irá utilizar de ferramentas de algumas ferramentas de comunicação: 
 
-- Google Drive para o compartilhamento de arquivos;
-- GitHub para a documentação e controle de versão do projeto;
-- Slack para a comunicação fora das reuniões;
-- Google Hangout para um melhor entendimento e nas comunicações quando o slack não for o suficiente;
-- Trello ´para o tracking do andamento das atividades.
+- **Google Drive:** Compartilhamento e elaboração de arquivos e documentos;
+- **GitHub:** Documentação e controle de versão do projeto;
+- **Slack:** Comunicação fora das reuniões;
+- **Google Hangout:** Realização de reuniões não presenciais;
+- **Trello:** Rastreamento do andamento das atividades.
