@@ -1,6 +1,6 @@
 # Membros
 
-|           Name          |            email           |    github     |
+|           Name          |            E-mail           |    Github     |
 |:-----------------------:|:--------------------------:|:-------------:|
 | Fabio Teixeira          |    fabio1079@gmail.com     |   fabio1079   |
 | Lucas de Araujo Martins | lucasamartins465@gmail.com | martinslucas  |
