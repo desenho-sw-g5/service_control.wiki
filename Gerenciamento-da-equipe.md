@@ -16,7 +16,5 @@ Além das reuniões presenciais, o time irá utilizar de ferramentas de algumas 
 - Google Drive para o compartilhamento de arquivos;
 - GitHub para a documentação e controle de versão do projeto;
 - Slack para a comunicação fora das reuniões;
-- Google Hangout para um melhor entendimento e nas comunicações quando o slack não for o suficiente.
-
-# 4. Kanban
-O time utilizará do kanban para o tracking do andamento das atividades.
+- Google Hangout para um melhor entendimento e nas comunicações quando o slack não for o suficiente;
+- Trello ´para o tracking do andamento das atividades.
