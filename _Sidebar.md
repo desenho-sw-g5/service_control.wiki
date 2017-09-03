@@ -9,4 +9,4 @@
 ## <b>[Gerenciamento da Equipe](https://github.com/desenho-sw-g5/service_control/wiki/Gerenciamento-da-equipe)</b>
 
 ## <b>[Engenharia de Requisitos](https://github.com/desenho-sw-g5/service_control/wiki/Engenharia-de-Requisitos)</b>
-* <b>[Documento de Visão](https://github.com/https://github.com/desenho-sw-g5/service_control/wiki)</b>
+* <b>[Documento de Visão](https://github.com/desenho-sw-g5/service_control/wiki/Documento-de-Vis%C3%A3o)</b>
