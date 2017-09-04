@@ -181,11 +181,11 @@ Essa estratégia consiste em aceitar a oportunidade caso ocorra, porém não per
 
 ## 8. Controle dos Riscos
 
-O Controle dos riscos é a implementação da **resposta aos riscos**. Tendo em mente as estratégias de abordagem dos diferentes riscos, a equipe deve se organizar para explorar ou eliminar riscos. A Técnica utilizada para gerenciar os riscos é a de **reuniões**.
+Controlar os riscos consiste em oferecer uma resposta a eles. Para isso, a equipe decidiu implementar um modelo de reuniões, de modo a organizar o fluxo de trabalho, explorar e eliminar os riscos.
 
 ### 8.1. Reuniões
 
-Para garantir o monitoramento dos riscos, o gerenciamento dos riscos deve ser um item das reuniões periódicas do projeto. O tempo e atenção devem ser alocados de acordo com o estado de cada risco. A aplicação dessa técnica visa melhorar a gerência de riscos com o monitoramento frequênte dos riscos.
+Para monitorar e gerenciar os riscos adequadamente, serão realizadas reuniões periódicas. O tem po e a atenção devem ser alocados de acordo com o estado de cada risco. Esta prática irá resultar numa melhora na gerência de riscos, por fornecer um monitoramento mais frequente.
 
 ## 5. Referências
 
