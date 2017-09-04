@@ -160,26 +160,6 @@ Mitigar o risco é uma resposta em que a equipe do projeto age para reduzir a pr
 
 A aceitação é a resposta ao risco em que a equipe decide não agir para diminuir a orcorrência do risco. Essa abordagem é aplicada quando não é possível ou economicamente inviável evitar, diminuir ou transferir o risco.
 
-### 7.2. Riscos positivos
-
-As estratégias a seguir devem ser usadas de acordo com o risco positivo, buscando o melhor aproveitamento dele.
-
-#### 7.2.1. Explorar
-
-Essa estratégia pode ser escolhida para riscos em que exista o desejo de garantir que a oportunidade seja concretizada. Ela procura eliminar incertezas e garante o acontecimento do risco.
-
-#### 7.2.2. Melhorar
-
-Essa estratégia é usada para aumentar a probabilidade ou impacto de um risco positivo.Identificar e maximizar os principais fatores desse risco pode trazer grandes avanços para os objetivos do projeto.
-
-#### 7.2.3. Compartilhar
-
-O compartilhamento de um risco consiste em alocar integral ou parcialmente a responsabilidade a um terceiro que tenha mais capacidade de explora-lo.
-
-#### 7.2.4. Aceitar
-
-Essa estratégia consiste em aceitar a oportunidade caso ocorra, porém não persegui-la.
-
 ## 8. Controle dos Riscos
 
 Controlar os riscos consiste em oferecer uma resposta a eles. Para isso, a equipe decidiu implementar um modelo de reuniões, de modo a organizar o fluxo de trabalho, explorar e eliminar os riscos.
