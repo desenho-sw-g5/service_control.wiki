@@ -14,7 +14,7 @@
       
 # 1. Introdução
 
-Este plano de gerenciamento documenta as etapas do ciclo de vida do projeto, como será feito o monitoramento e controle do projeto, 
+Este plano de gerenciamento documenta as etapas do ciclo de vida do projeto, como será feito o seu monitoramento e controle, e detalha as decomposições do gerenciamento do projeto em planos de gerenciamento específicos.
 
 # 2. Ciclo de Vida do Projeto
 
