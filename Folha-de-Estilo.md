@@ -235,7 +235,9 @@ if (age >= 18):
    print (maior de idade)
 ```
 <br/><b>3.1 In a Big conditions put space between they</b>
-<br/>_Wrong Example:_
+<br/>
+_Wrong Example:_
+
 ```python
 if((name=='Carlos'and age==10)or(name=='Ana'and age == 8)):
 ```
@@ -295,25 +297,26 @@ In overly complicated instructions you should write each condition in a line, al
 
 _Right Example:_
 ```python
-if (((var_1 > var_2) && (var_1 > var_3)) ||
-    ((var_1 > 1) && (var_2 < 10)) ||
-    (var_3 = 0)):
-        do_this( )
+if (var_1 > var_2) and (var_1 > var_3) or \
+    (var_1 > 1) and (var_2 < 10) or \
+    (var_3 = 0):
+    # Add some comment to ensure the code won't be confused the if statement
+    do_this()
 else:
    do_that( )
 ```
 _Wrong Example 1:_
 ```python
-if (((var_1 > var_2) && (var_1 > var_3)) ||
-((var_1 > 1) && (var_2 < 10)) ||
-(var_3 = 0)):
+if (((var_1 > var_2) and (var_1 > var_3)) or \
+    ((var_1 > 1) and (var_2 < 10)) or \
+    (var_3 = 0)):
     do_this( )
 else:
     do_that( )
 ```
 _Wrong Example 2:_
 ```python
-if (((var_1 > var_2) && (var_1 > var_3)) || ((var_1 > 1) && (var_2 < 10)) || (var_3 = 0)):
+if (((var_1 > var_2) and (var_1 > var_3)) or ((var_1 > 1) and (var_2 < 10)) or (var_3 = 0)):
     do_this( )
 else:
     do_that( )
@@ -321,16 +324,20 @@ else:
 
 ## 5. Routines
 
-<br/><b>5.1 Use blank lines to separate parts of the routine.</b>
+<br/><b>5.1 Always use docstrings inside tne routines</b>
 
 _Right example:_
 ```python
 def showAccount(accountNumber):
-
+    """
+    Some docstring
+    """
     print(accountNumber)
 
 def retrieveAccount(accountNumber):
-
+    """
+    Some other docstring
+    """
     findNumber()
 
 ```
@@ -342,26 +349,6 @@ def showAccount(accountNumber):
     print(accountNumber)
 def retrieveAccount(accountNumber):
     findNumber()
-
-```
-<br/><b>5.1 Use standart identation on the parameters of the routine
-
-_Right example:_
-```python
-
-def setBalance (
-    id ,
-    balance,
-    date,
-    user
-):
-
-```
-_Wrong example:_
-
-```python
-
-def setBalance (id, balance, date, user):
 
 ```
 
@@ -376,7 +363,7 @@ _Right example:_
 ```python
 
 class PersonNames:
-
+    pass
 ```
 
 _Wrong example:_
@@ -384,7 +371,7 @@ _Wrong example:_
 ```python
 
 class person_Names:
-
+    pass
 ```
 
 <br/><b>6.3 Variable shoud use lower_case_with_underscores convention.</b>
