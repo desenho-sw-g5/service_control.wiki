@@ -14,6 +14,8 @@
       
 # 1. Introdução
 
+Este plano de gerenciamento documenta as etapas do ciclo de vida do projeto, como será feito o monitoramento e controle do projeto, 
+
 # 2. Ciclo de Vida do Projeto
 
 # 3. Baselines 
