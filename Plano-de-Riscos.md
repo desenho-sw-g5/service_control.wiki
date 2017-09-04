@@ -62,7 +62,7 @@ Após o registro dos riscos, eles devem ser organizados na tabela a seguir para 
   </tr>
   <tr>
     <td>
-    **Monitoramento**
+    <b>Monitoramento<\b>
     </td>
     <td colspan=5>
       _
@@ -70,7 +70,7 @@ Após o registro dos riscos, eles devem ser organizados na tabela a seguir para 
   </tr>
   <tr>
     <td>
-    **Resposta**
+    <b>Resposta<\b>
     </td>
     <td colspan=5>
       _
