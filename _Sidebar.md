@@ -1,8 +1,8 @@
 ***
 # Service Control Center
+## <b>[Home](https://github.com/desenho-sw-g5/service_control/wiki)</b>
 
 # Documentação
-## <b>[Home](https://github.com/desenho-sw-g5/service_control/wiki)</b>
 
 ## <b>[Metodologia](https://github.com/desenho-sw-g5/service_control/wiki/Metodologia)</b>
 
