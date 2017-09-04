@@ -138,7 +138,7 @@ A priorização dos riscos se baseia totalmente na experiência dos integrantes 
 
 Responder aos riscos significa aumentar as oportunidades e reduzir as ameaças ao projeto.
 
-### 7.1. Riscos negativos
+### 7.1. Riscos
 
 Caso seja necessário utilizar alguma abordagem pela equipe de gerenciamento, ela deve ser documentada de forma sucinta.
 
