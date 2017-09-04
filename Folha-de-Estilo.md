@@ -19,6 +19,14 @@ _Right Example:_
 ```python
 if iterator > constant:
     do_something()
+
+
+# Add a comment, which will provide some distinction in editors
+# supporting syntax highlighting.
+if (this_is_one_thing and
+    that_is_another_thing):
+    # Since both conditions are true, we can frobnicate.
+    do_something()
 ```
 **1.1.2. Lines are limited to a maximum of 80 characters**
 
@@ -31,6 +39,10 @@ _Right Example:_
 ```python
 total = ((number_of_items * base_price) + (taxes * dollar_quotation)
          - (sub_total - commercial_discount))
+
+with open('/path/to/some/file/you/want/to/read') as file_1, \
+     open('/path/to/some/file/being/written', 'w') as file_2:
+    file_2.write(file_1.read())
 ```
 
 **1.1.3. Align operands with delimiter's opening.**
@@ -62,6 +74,7 @@ def long_function_name(
         var_one, var_two, var_three,
         var_four):
     print(var_one)
+
 ```
 **1.1.4. Closing brace/bracket/parenthesis may be lined up under the first character of the line that starts the multi-line construct.**
 
@@ -81,6 +94,11 @@ my_vector = [
     4, 5, 6,
     7, 8, 9
 ]
+
+result = some_function_that_takes_arguments(
+    'a', 'b', 'c',
+    'd', 'e', 'f',
+)
 ```
 
 **1.1.5. A line should break after a binary operator**
