@@ -10,4 +10,8 @@
 
 ## Riscos
 
+![](https://i.imgur.com/yj0Czaq.png)
+
 ## Priorização e Ação
+
+![](https://i.imgur.com/VYEbp2P.png)
