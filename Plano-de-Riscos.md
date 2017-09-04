@@ -31,7 +31,7 @@ Esta ferramenta de forma geral é um quadro onde são listados internamente for�
 
 ## 4. Registro dos Riscos
 
-Os riscos devem ser dividos em 2 grupos de acordo com seu tipo, **positivo** e **negativo** tanto na documentação quanto na interpretação.
+Os riscos do projeto até o momento devem ser encarados unicamente como **negativos**.
 
 ### 4.1 Documentação dos Riscos
 
@@ -41,7 +41,7 @@ Os riscos devem ser dividos em 2 grupos de acordo com seu tipo, **positivo** e *
 
 ### 4.2 Interpretação dos Riscos
 
-Após o registro dos riscos, eles devem ser organizados na tabela a seguir para melhorar a interpretação relacionando o risco com outros fatores.
+Com os riscos registrados eles devem ser incluídos na seguinte tabela para que seja tomada a ação devida
 
 <table>
  	<tr>                                                                             
@@ -50,7 +50,6 @@ Após o registro dos riscos, eles devem ser organizados na tabela a seguir para 
     <th>Probabilidade</th>
     <th>Prioridade</th>
     <th>Estratégia</th>
-    <th>Responsável</th>
   </tr>
   <tr>
     <td>Rxn</td>
@@ -60,37 +59,21 @@ Após o registro dos riscos, eles devem ser organizados na tabela a seguir para 
     <td></td>
     <td></td>
   </tr>
-  <tr>
-    <td>
-    <b>Monitoramento<\b>
-    </td>
-    <td colspan=5>
-      _
-    </td>    
-  </tr>
-  <tr>
-    <td>
-    <b>Resposta<\b>
-    </td>
-    <td colspan=5>
-      _
-    </td>
   </tr>
 </table>
 
-O **Monitoramento** e **Resposta** estão com linhas completas pois o seus conteúdos são bem mais extensos que os conteúdos das outras colunas. A divisão entre os Riscos se dá com o preenchimento do campo ID.
-
 ## 5. Análise qualitativa dos Riscos
 
-A análise qualitativa dos riscos consiste no processo de priorização de riscos para que seja possível relaciona-los com a sua probabilidade de ocorrência e impacto. Com a sua aplicação os gerentes do projeto podem reduzir o nível de incerteza e focar os ricos de alta prioridade. Essa análise é vista nas tabelas definidas anteriormente.
+Esta análise diz respeito a priorização dos riscos para a equipe que deve ser relacionado com a sua probabilidade de ocorrência e o impacto causado. Esta análise é feita com base nas tabelas descritas acima.
 
 ### 5.1. Categorização de riscos
 
 A utilização do EAR deve ser usada para a compreensão dos riscos. A equipe de gerência deve identificar à qual categoria e subcategorias do EAR os riscos se  encaixam.
+Os riscos são melhores compreendidos utilizando a EAR. na qual a equipe de desenho identifica a qual categoria e subcategoria pertence o risco.
 
 ## 6. Análise quantitativa dos Riscos
 
-Análise quantitativa consiste em analisar numericamente o efeito dos riscos identificados nos objetivos do projeto. Os riscos vão ser quantificados em relação a **impacto**, **probabilidade** e **prioridade**.
+Significa analisar numericamente o efeito dos riscos identificados nos objetivos do projeto. Os riscos vão ser quantificados em relação a **impacto**, **probabilidade** e **prioridade**.
 
 Os riscos então devem ser classificados usando a seguinte escala:
 
@@ -104,7 +87,7 @@ A classificação de cada risco deve ser feita em reunião da equipe de gerencia
 
 ### 6.1. Quatificação do Impacto
 
-Para conseguir quantificar o impacto a equipe de gerenciamento deve levar em conta **custo**, **tempo**, **escopo** e **qualidade**.
+Para quantificação do impacto a equipe deve levar em conta **custo**, **tempo**, **escopo** e **qualidade**.
 
 A tabela abaixo deve ser usada como referência:
 
@@ -118,7 +101,7 @@ A tabela abaixo deve ser usada como referência:
 
 ### 6.2. Quatificação da Probabilidade
 
-Para quantificar os riscos em relação a sua probabilidade de ocorrência a seguinte tabela deve ser usada:
+Já para analisar a probabilidade de ocorrência de um risco a seguinte tabela deve ser usada:
 
 | Probabilidade | Intervalo |
 |:-------------:|:---------:|
@@ -130,7 +113,7 @@ Para quantificar os riscos em relação a sua probabilidade de ocorrência a seg
 
 ### 6.3. Quatificação da Prioridade
 
-Para definir a prioridade do risco deve-se relacionar a Probabilidade com o Impacto do risco como na tabela a seguir:
+Já a prioridade deve ser quantificada da seguinte forma:
 
 | Probabilidade / Impacto | Muito Baixa | Baixo | Média | Alta | Muito Alta |
 |:-----------------------:|:-----------:|:-----:|:-----:|:----:|:----------:|
@@ -140,7 +123,7 @@ Para definir a prioridade do risco deve-se relacionar a Probabilidade com o Impa
 | **Alto** | 4 | 8 | 12 | 16 | 20 |
 | **Muito Alto** | 5 | 10 | 15 | 20 | 25 |
 
-A prioridade dos riscos deve ser definida pela equipe de gerência de acordo com a experiência de seus integrantes. A tabela a seguir deve ser usada para quantificar os riscos:
+A priorização dos riscos se baseia totalmente na experiência dos integrantes da equipe, sendo assim, para quantificar os ricos será usado:
 
 | Prioridade | Intervalo |
 |:-------------:|:---------:|
@@ -152,17 +135,13 @@ A prioridade dos riscos deve ser definida pela equipe de gerência de acordo com
 
 ## 7. Planejamento de Resposta dos Riscos
 
-A resposta aos riscos consiste na atividade de aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto, assim permitindo a abordade dos riscos por prioridades.
-
-Os riscos serão classificados em 2 tipos **Riscos negativos** e **Riscos positivos**. Segue abaixo a a abordagem que deve ser aplicada a cada um deles:
+Responder aos riscos significa aumentar as oportunidades e reduzir as ameaças ao projeto.
 
 ### 7.1. Riscos negativos
 
-Riscos negativos são aqueles que podem atrapalhar ou impedir a execução do projeto.
-
 Caso seja necessário utilizar alguma abordagem pela equipe de gerenciamento, ela deve ser documentada de forma sucinta.
 
-As seguintes atitudes devem ser tomadas para abordar da melhor forma os riscos negativos:
+As seguintes atitudes devem ser tomadas para abordar da melhor forma os riscos:
 
 #### 7.1.1. Prevenir
 
