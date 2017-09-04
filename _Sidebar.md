@@ -7,7 +7,7 @@
 ## <b>[Metodologia](https://github.com/desenho-sw-g5/service_control/wiki/Metodologia)</b>
 
 ## <b>[Gerenciamento da Equipe](https://github.com/desenho-sw-g5/service_control/wiki/Gerenciamento-da-equipe)</b>
-* <b>[Plano de Riscos](https://github.com/desenho-sw-g5/service_control/wiki/Modelo-de-Entrevista)</b>
+* <b>[Plano de Riscos](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Riscos)</b>
 ## <b>[Engenharia de Requisitos](https://github.com/desenho-sw-g5/service_control/wiki/Engenharia-de-Requisitos)</b>
 * <b>[Modelo de Entrevista](https://github.com/desenho-sw-g5/service_control/wiki/Modelo-de-Entrevista)</b>
 * <b>[Rastreabilidade de Requisitos](https://github.com/desenho-sw-g5/service_control/wiki/Rastreabilidade-de-Requisitos)</b>
