@@ -17,20 +17,20 @@ if (iterator > constant)
 _Right Example:_
 
 ```python
-if (iterator > constant)
-    do_something()  
+if iterator > constant:
+    do_something()
 ```
 **1.1.2. Lines are limited to a maximum of 80 characters**
 
 _Wrong Example:_
 ```python
-total = ((number_of_items * base_price) + (taxes * dollar_quotation) - (sub_total - commercial_discount))  
+total = ((number_of_items * base_price) + (taxes * dollar_quotation) - (sub_total - commercial_discount))
 ```
 
 _Right Example:_
 ```python
 total = ((number_of_items * base_price) + (taxes * dollar_quotation)
-         - (sub_total - commercial_discount))  
+         - (sub_total - commercial_discount))
 ```
 
 **1.1.3. Align operands with delimiter's opening.**
@@ -155,10 +155,10 @@ import sys
 <br/><b>2.1 Comments should be complete sentences.</b>
 <br/><b>2.2 All comments must have a blank line above before begins</b>
 <br/><b>2.3 Comments must have a maximum of 75 characters per line</b>
-<br/><b>2.4 Single line comments must be written with # (space) (comment)</b> 
+<br/><b>2.4 Single line comments must be written with # (space) (comment)</b>
 <br/><b>2.5 All comments must be idented with the code</b>
-<br/><b>2.6 All comments must begin with first letter capitalized</b> 
-<br/><b>2.7 All comments must be written in English</b> 
+<br/><b>2.6 All comments must begin with first letter capitalized</b>
+<br/><b>2.7 All comments must be written in English</b>
 
 _Wrong Example:_
 ```python
@@ -178,27 +178,27 @@ _Right Example:_
 
     print(x)
 ```
-<br/><b>2.8 Multiple line comments must be writed with """ (space) (comment) (space) """ at the end</b> 
+<br/><b>2.8 Multiple line comments must be writed with """ (space) (comment) (space) """ at the end</b>
 <br/><b>2.9 Lines bellow the first one must be allign with the line above</b>
 
-_Wrong Example:_ 
+_Wrong Example:_
 ```python
-# Loop to iterate in the range of table bla bla bla bla bla bla 
-# Bla bla bla bla bla bla bla 
+# Loop to iterate in the range of table bla bla bla bla bla bla
+# Bla bla bla bla bla bla bla
 for x in range(0, 3):
 
 #Printing the iterator
 print(x)
 ```
-_Right Example:_ 
+_Right Example:_
 ```python
 
-""" Loop to iterate in the range of table 
+""" Loop to iterate in the range of table
       of students """
-                   
+
 for x in range(0, 3):
 
-      # Printing the iterator iterator iterator iterator 
+      # Printing the iterator iterator iterator iterator
 
       print(x)
 ```
@@ -216,7 +216,7 @@ _Right Example:_
 if (age >= 18):
    print (maior de idade)
 ```
-<br/><b>3.1 In a Big conditions put space between they</b> 
+<br/><b>3.1 In a Big conditions put space between they</b>
 <br/>_Wrong Example:_
 ```python
 if((name=='Carlos'and age==10)or(name=='Ana'and age == 8)):
@@ -229,15 +229,15 @@ if((name == 'Carlos' and age == 10) or (name == 'Ana' and age == 8)):
 
 _Wrong Example:_
 ```python
-name = input ('digite seu nome')<br /> 
-age = input ('digite sua idade')<br /> 
+name = input ('digite seu nome')<br />
+age = input ('digite sua idade')<br />
 people = People(name , age) <br />
 print(people.getName()) <br />
 print(people.getAge()) <br />
 ```
 _Right Example:_
 ```python
-name = input ('digite seu nome')<br /> 
+name = input ('digite seu nome')<br />
 age = input ('digite sua idade') <br />
 
 people = People(name,age) <br />
@@ -253,7 +253,7 @@ _Right Example:_
 
 ```python
 
-if (var_1 > 100): 
+if (var_1 > 100):
     do_this( )
 else:
     do_that( )
@@ -263,7 +263,7 @@ _Wrong Example:_
 
 ```python
 
-if (var_1 > 100): 
+if (var_1 > 100):
     do_this( )
     else:
     do_that( )
@@ -278,7 +278,7 @@ In overly complicated instructions you should write each condition in a line, al
 _Right Example:_
 ```python
 if (((var_1 > var_2) && (var_1 > var_3)) ||
-    ((var_1 > 1) && (var_2 < 10)) || 
+    ((var_1 > 1) && (var_2 < 10)) ||
     (var_3 = 0)):
         do_this( )
 else:
@@ -287,7 +287,7 @@ else:
 _Wrong Example 1:_
 ```python
 if (((var_1 > var_2) && (var_1 > var_3)) ||
-((var_1 > 1) && (var_2 < 10)) || 
+((var_1 > 1) && (var_2 < 10)) ||
 (var_3 = 0)):
     do_this( )
 else:
@@ -305,7 +305,7 @@ else:
 
 <br/><b>5.1 Use blank lines to separate parts of the routine.</b>
 
-_Right example:_ 
+_Right example:_
 ```python
 def showAccount(accountNumber):
 
@@ -317,7 +317,7 @@ def retrieveAccount(accountNumber):
 
 ```
 _Wrong example:_
- 
+
 ```python
 
 def showAccount(accountNumber):
@@ -328,7 +328,7 @@ def retrieveAccount(accountNumber):
 ```
 <br/><b>5.1 Use standart identation on the parameters of the routine
 
-_Right example:_ 
+_Right example:_
 ```python
 
 def setBalance (
