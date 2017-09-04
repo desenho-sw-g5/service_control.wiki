@@ -9,15 +9,16 @@ Para que o planejamento seja executado é necessário ter alguém ou uma equipe 
 Neste caso o responsável pela análise e execução das devidas respostas aos riscos será o scrum master da equipe, um membro rotativo que vai liderar o gerenciamento.
 ### 2.2. Categoria dos Riscos
 Os riscos podem ser categorizados da seguinte forma:
-Riscos técnicos - Os riscos técnicos estão relacionados ao conhecimento técnico da equipe, o que envolve a tecnologia e as ferramentas que serão utilizadas.
 
-Riscos de Qualidade - Riscos relacionados às condições que devem ser atendidas para que o agrade o cliente e os usuários finais, tais como manutenibilidade, usabilidade etc.
+**Riscos técnicos** - Os riscos técnicos estão relacionados ao conhecimento técnico da equipe, o que envolve a tecnologia e as ferramentas que serão utilizadas.
 
-Riscos Externos - Esses são riscos além do controle da equipe e podem envolver questões políticas, governamentais, entre outras.
+**Riscos de Qualidade** - Riscos relacionados às condições que devem ser atendidas para que o agrade o cliente e os usuários finais, tais como manutenibilidade, usabilidade etc.
 
-Riscos Organizacionais - Recursos organizacionais envolvem dependências do projeto, tais como finanças e priorizações.
+**Riscos Externos** - Esses são riscos além do controle da equipe e podem envolver questões políticas, governamentais, entre outras.
 
-Riscos na Gerência do Projeto - Esses riscos como o próprio nome diz se ligam a questões de gerenciamento como estimativas, controle e comunicação.
+**Riscos Organizacionais** - Recursos organizacionais envolvem dependências do projeto, tais como finanças e priorizações.
+
+**Riscos na Gerência do Projeto** - Esses riscos como o próprio nome diz se ligam a questões de gerenciamento como estimativas, controle e comunicação.
 
 
 ### 2.3. EAR
