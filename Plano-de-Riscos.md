@@ -25,5 +25,5 @@ Os riscos serão identificados durante todo o projeto e terão como base oportun
 O SWOT é uma importante ferramenta de gerenciamento utilizada para recolher dados que caracterizam o ambiente interno e externo da equipe possibilitando uma macro visualização de problemas e riscos ao projeto.
 Esta ferramenta de forma geral é um quadro onde são listados internamente forças e fraquezas e externamente ameaças e oportunidades a equipe de forma a aumentar a chance de se identificar os riscos.
 
-# 4. Registro dos Riscosc
+# 4. Registro dos Riscos
 
