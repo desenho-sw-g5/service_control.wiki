@@ -18,3 +18,10 @@ Riscos na Gerência do Projeto - Esses riscos como o próprio nome diz se ligam 
 
 ### 2.3. EAR
 A estrutura análitica de riscos serve como um guia para auxiliar na análise do contexto mostrando as principais categorias em que se encaixam os riscos do projeto. Essas categorias estão listadas acima, além disso a EAR terá subcategorias que especificam os riscos do projeto.
+
+# 3. Identificação dos Riscos
+Os riscos serão identificados durante todo o projeto e terão como base oportunidades e ameaças à equipe, elementos externos, e forças e fraquezas, elementos internos, todos influenciando na produtividade da equipe.
+## 3.1. SWOT
+O SWOT é uma importante ferramenta de gerenciamento utilizada para recolher dados que caracterizam o ambiente interno e externo da equipe possibilitando uma macro visualização de problemas e riscos ao projeto.
+Esta ferramenta de forma geral é um quadro onde são listados internamente forças e fraquezas e externamente ameaças e oportunidades a equipe de forma a aumentar a chance de se identificar os riscos.
+
