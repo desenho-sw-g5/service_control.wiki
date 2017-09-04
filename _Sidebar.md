@@ -10,4 +10,5 @@
 
 ## <b>[Engenharia de Requisitos](https://github.com/desenho-sw-g5/service_control/wiki/Engenharia-de-Requisitos)</b>
 * <b>[Modelo de Entrevista](https://github.com/desenho-sw-g5/service_control/wiki/Modelo-de-Entrevista)</b>
+* <b>[Rastreabilidade de Requisitos](https://github.com/desenho-sw-g5/service_control/wiki/Rastreabilidade-de-Requisitos)</b>
 * <b>[Documento de Visão](https://github.com/desenho-sw-g5/service_control/wiki/Documento-de-Vis%C3%A3o)</b>
