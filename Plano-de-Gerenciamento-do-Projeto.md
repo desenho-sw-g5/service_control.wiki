@@ -7,10 +7,9 @@
 ## Sumário
 1. [Introdução](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#1-introdu%C3%A7%C3%A3o)
 2. [Ciclo de Vida do Projeto](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#2-ciclo-de-vida-do-projeto)
-3. [Baselines](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#3-baselines)
-4. [Monitoramento e Controle](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#4-monitoramento-e-controle)
-5. [Planos de Gerenciamento](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#5-planos-de-gerenciamento)
-6. [Referência Bibliográfica](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#6-refer%C3%AAncia-bibliogr%C3%A1fica)
+3. [Monitoramento e Controle](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#4-monitoramento-e-controle)
+4. [Planos de Gerenciamento](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#5-planos-de-gerenciamento)
+5. [Referência Bibliográfica](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#6-refer%C3%AAncia-bibliogr%C3%A1fica)
       
 # 1. Introdução
 
@@ -18,11 +17,13 @@ Este plano de gerenciamento documenta as etapas do ciclo de vida do projeto, com
 
 # 2. Ciclo de Vida do Projeto
 
-# 3. Baselines 
+Todo o desenvolvimento do software será feito utilizando metodologias ágeis (adaptações do Scrum e do SAFe) e o ciclo de vida do projeto consequentemente acompanhará os ciclos (sprints) destas metodologias. Por definição estas sprints comportam entregas funcionais e passam por validação por parte do cliente.
 
-# 4. Monitoramento e Controle
+# 3. Monitoramento e Controle
 
-# 5. Planos de Gerenciamento
+O monitoramento e controle do projeto serão feitos sob termos de riscos, custos, qualidade, configuração e comunicação do projeto.
+
+# 4. Planos de Gerenciamento
 
 <p align="justify">O Plano de Gerenciamento é decomposto em planos de gerenciamento específicos: </p>
 
@@ -33,4 +34,4 @@ Este plano de gerenciamento documenta as etapas do ciclo de vida do projeto, com
 * [Plano de Gerenciamento de Comunicação](link)
 
 
-# 6. Referência Bibliográfica
+# 5. Referência Bibliográfica
