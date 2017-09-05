@@ -32,3 +32,61 @@ Calculando os três valores acima, é possível avaliar a situação orçamentá
 | **VP** |Variação de Prazos | 
 | **IDC** | Índice de Desempenho de Custos |
 | **IDP** | Índice de Desempenho de Prazos |
+
+A definição e a interpretação de cada atributo são definidos abaixo.
+
+## i. Variação de Custos
+
+O déficit ou excedente orçamentário em um determinado momento (diferença entre o valor agregado e o custo real):
+
+Fórmula: **VC = VA – CR**
+
+### Interpretação
+
+| Resultado | Interpretação do Resultado | 
+| :---: | :---: | 
+| *VC > 0* | Custo mais baixo que o planejado |
+| *VC < 0* | Custo mais alto que o planejado | 
+| *VC = 0* | Custo conforme planejado |
+
+## ii. Variação de Prazos
+
+Quantidade de tempo em que o projeto está adiantado ou atrasado em relação à deadline, em um determinado momento (diferença entre o valor agregado e o valor planejado)
+
+Fórmula: **VP = VA – VP**
+
+### Interpretação
+
+| Resultado | Interpretação do Resultado | 
+| :---: | :---: | 
+| *VP > 0* | Adiantado |
+| *VP < 0* | Atrasado | 
+| *VP = 0* | No prazo |
+
+## iii. Índice de Desempenho de Custos
+
+Define a proporção (pode ser entendido como uma concentração, eficiência) do valor agregado e o custo real.
+
+Fórmula: **IDC = VA/CR**
+
+### Interpretação
+
+| Resultado | Interpretação do Resultado | 
+| :---: | :---: | 
+| *IDC > 1* | Custo mais baixo que o planejado |
+| *IDC < 1* | Custo mais alto que o planejado | 
+| *IDC = 1* | Custo conforme planejado |
+
+## iv. Índice de Desempenho de Prazos
+
+Uma medida de eficiência do cronograma expressa como a relação do valor agregado /valor planejado.
+
+Fórmula: **IDP= VA/VP**
+
+### Interpretação
+
+| Resultado | Interpretação do Resultado | 
+| :---: | :---: | 
+| *IDP > 1* | Adiantado |
+| *IDP < 1* | Atrasado | 
+| *IDP = 1* | No prazo |
