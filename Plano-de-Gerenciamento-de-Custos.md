@@ -91,7 +91,7 @@ Fórmula: **IDP= VA/VP**
 | *IDP < 1* | Atrasado | 
 | *IDP = 1* | No prazo |
 
-# 6. Análise Tempo X Orçamento
+# 3. Análise Tempo X Orçamento
 
 Os índices de <i>Desempenho de Custos</i> e de <i>Desempenho de Prazos</i> permitem fazer uma relação entre eles, à fim de avaliar o projeto em termos de cronograma e orçamento.
 
