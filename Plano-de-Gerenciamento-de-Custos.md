@@ -95,7 +95,7 @@ Fórmula: **IDP= VA/VP**
 
 Os índices de <i>Desempenho de Custos</i> e de <i>Desempenho de Prazos</i> permitem fazer uma relação entre eles, à fim de avaliar o projeto em termos de cronograma e orçamento.
 
-| Orçamento/Cronograma| Atraso no cronograma | Dentro do prazo | Adiantado no cronograma |
+| *Orçamento/Cronograma*| Atraso no cronograma | Dentro do prazo | Adiantado no cronograma |
 | :---: | :---:| :---: | :---:| 
 | **Abaixo do orçamento** | Dados insuficientes | Bom | Bom |
 | **Dentro do orçamento**| Ruim | Bom | Bom |
