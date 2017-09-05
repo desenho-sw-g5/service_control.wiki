@@ -14,3 +14,21 @@ Cada atividade no projeto envolvendo custo deve passar por esta estimativa. Como
 
 # 2. Controle de custos
 
+Para o controle e monitoramento de controle de custos a técnica <b>GVA</b>(<i>Gerenciamento de Valor Agregado</i>) será utilizada.
+É necessário definir 3 siglas utilizadas pela GVA:
+
+| Sigla | Significado | 
+| :---: | :---: | 
+| **VP** | Valor planejado | 
+| **CR** | Custo real |
+| **VA** | Valor agregado |
+
+
+Calculando os três valores acima, é possível avaliar a situação orçamentária do projeto utilizando os seguintes indicadores:
+
+| Sigla | Significado | 
+| :---: | :---: | 
+| **VC** | Variação de Custos |
+| **VP** |Variação de Prazos | 
+| **IDC** | Índice de Desempenho de Custos |
+| **IDP** | Índice de Desempenho de Prazos |
