@@ -17,7 +17,7 @@ Este plano de gerenciamento documenta as etapas do ciclo de vida do projeto, com
 
 # 2. Ciclo de Vida do Projeto
 
-Todo o desenvolvimento do software será feito utilizando metodologias ágeis (adaptações do Scrum e do SAFe) e o ciclo de vida do projeto consequentemente acompanhará os ciclos (sprints) destas metodologias. Por definição estas sprints comportam entregas funcionais e passam por validação por parte do cliente.
+Todo o desenvolvimento do software será feito utilizando metodologias ágeis (adaptações do Scrum e do SAFe) e o ciclo de vida do projeto consequentemente acompanhará os ciclos (sprints) destas metodologias. Por definição as sprints comportam entregas funcionais e frequentes, passam por validação por parte do cliente (que participa do desenvolvimento) e são revisadas pelas equipes técnicas (desenvolvedores, em geral).
 
 # 3. Monitoramento e Controle
 
