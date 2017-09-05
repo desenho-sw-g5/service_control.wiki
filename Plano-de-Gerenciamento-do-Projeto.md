@@ -28,10 +28,10 @@ O monitoramento e controle do projeto serão feitos sob termos de riscos, custos
 <p align="justify">O Plano de Gerenciamento é decomposto em planos de gerenciamento específicos: </p>
 
 * [Plano de Gerenciamento de Riscos](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Riscos)
-* [Plano de Gerenciamento de Custos](link)
-* [Plano de Gerenciamento de Qualidade](link)
-* [Plano de Gerenciamento de Configuração](link)
-* [Plano de Gerenciamento de Comunicação](link)
+* [Plano de Gerenciamento de Custos](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-de-Custos)
+* Plano de Gerenciamento de Qualidade
+* Plano de Gerenciamento de Configuração
+* Plano de Gerenciamento de Comunicação
 
 
 # 5. Referência Bibliográfica
