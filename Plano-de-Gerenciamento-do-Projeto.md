@@ -8,7 +8,7 @@
 1. [Introdução](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#1-introdu%C3%A7%C3%A3o)
 2. [Ciclo de Vida do Projeto](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#2-ciclo-de-vida-do-projeto)
 3. [Monitoramento e Controle](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#4-monitoramento-e-controle)
-4. [Planos de Gerenciamento](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#5-planos-de-gerenciamento)
+4. [Planos de Gerenciamento](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#4-planos-de-gerenciamento)
 5. [Referência Bibliográfica](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto#6-refer%C3%AAncia-bibliogr%C3%A1fica)
       
 # 1. Introdução
