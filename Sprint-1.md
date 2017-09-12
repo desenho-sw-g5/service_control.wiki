@@ -8,8 +8,9 @@ Esta sprint tem como objetivo validar inicialmente algumas ideias arquiteturais,
 * <b>Pareamento 2:</b> Lucas Oliveira, Marlon.
 * <b>Pareamento 3:</b> Fábio, Hugo.
 
-## Scrum Master
-* <b>Scrum master selecionado para esta sprint:</b> Lucas Martins
+## Papéis
+* <b>_Scrum Master_ selecionado para esta sprint:</b> Lucas Martins
+* <b>_Product Owner_ selecionado para esta sprint:</b> Matheus
 
 ## Histórias Planejadas
 * <b>US_00:</b> Pareamento X
