@@ -90,12 +90,6 @@ Funcionários | Indivíduo que tem suas atividades suportadas pelo sistema, seja
 ##### 3.4.1. Empreendedor
 
 
-
-Empreendedor | Indivíduo responsável pela seleção das funcionalidades do sistema.
-Funcionários | Indivíduo que tem suas atividades suportadas pelo sistema, seja ele um garçom, caixa, gestor de estoque, etc.
-
-
-
 |  |  |  
 --------- | ------ | 
  Representantes | Indivíduo que contrata o serviço, responsável pela seleção das funcionalidades do sistema.
