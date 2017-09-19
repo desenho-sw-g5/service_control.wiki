@@ -29,5 +29,5 @@
 * <b>[Revisão/Restrospectiva](https://github.com/desenho-sw-g5/service_control/wiki/Revis%C3%A3o-da-Sprint-01)</b>
 
 ## Sprint 2
-* <b>[Planejamento]()</b>
+* <b>[Planejamento](https://github.com/desenho-sw-g5/service_control/wiki/Planejamento-da-Sprint-02)</b>
 * <b>[Revisão/Restrospectiva]()</b>
