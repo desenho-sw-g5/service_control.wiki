@@ -13,4 +13,8 @@ Esta sprint tem como objetivo validar inicialmente algumas ideias arquiteturais,
 * <b>_Product Owner_ selecionado para esta sprint:</b> Matheus
 
 ## Histórias Planejadas
-* <b>US_00:</b> Pareamento X
+* <b>TS_00: Definir Pré-Rastreabilidade</b> Pareamento 2
+* <b>TS_00: Rastreabilidade Vertical de Requisitos</b> Pareamento 1
+* <b>TS_00: Refatoração do Documento de Visão/Riscos</b> Pareamento 1
+* <b>US_01: Cadastro de Usuário</b> Pareamento 3
+* <b>US_02: Login do Usuário</b> Pareamento 3
