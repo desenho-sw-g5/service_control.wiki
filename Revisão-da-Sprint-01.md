@@ -1,15 +1,15 @@
-## Revisão da Sprint 01
-# Introdução
+# Revisão da Sprint 01
+## Introdução
 
 O objetivo dessa sprint foi a elaboração da documentação pendente, a refatoração de documentos incompletos e a validação da arquitetura.
  
-# Pontos Positivos
+## Pontos Positivos
 
 * Comunicação deu uma leve melhorada na semana.
 * Primeira versão da arquitetura elaborada e validada.
 * Pré rastreabilidade foi documentada.
 
-# Pontos Negativos
+## Pontos Negativos
 
 * Comunicação falha com os membros da equipe
 * Somente parte do grupo participa das reuniões com o cliente
@@ -17,7 +17,7 @@ O objetivo dessa sprint foi a elaboração da documentação pendente, a refator
 * Cadastro de usuário está sem teste
 
 
-# Melhorias
+## Melhorias
 
 * Rodízio de membros nas reuniões com o cliente
 * Documentar melhor a primeira versão da arquitetura
