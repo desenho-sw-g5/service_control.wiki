@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 18/08/2017 | 0.1| Criação do documento | Lucas Martins |
+12/08/2017 | 0.2| Criação do documento | Refatorando Documento |
 
 ------------------------------------
 
@@ -120,9 +121,48 @@ Funcionários | Indivíduo que tem suas atividades suportadas pelo sistema, seja
 
 O sistema terá a função de automatizar e fornecer suporte à atividades de empresas na área do comércio, permitindo uma adequação ao contexto de cada empreendimento por meio de um serviço de software web personalizável. 
 
+#### 4.2. Resumo dos recursos
+| **Benefício para o Cliente** | **Recursos de suporte** |
+| --- | --- |
+| Software como serviço | Software fornecido por assinatura |
+| Assinatura de serviços personalizados | Software modularizado |
+|  |  |
 
 
+### 5. Recursos do Produto
 
+* Software como serviço;
+* Capacidade de obter software à demanda, através de módulos;
+* Gerenciar (adicionar/remover) módulos através de uma aplicação _core_;
+* Capacidade de pagamento do serviço contratado;
+* 
+* 
+
+### 6. Restrições
+	
+Para utilização do produto descrito neste documento, o usuário utilizará um navegador, e deve pagar pela assinatura do sistema. Tais fatores geram algumas limitações, tais como:
+
+* O usuário deve dispor de acesso a internet;
+* O usuário deve dispor de um navegador;
+* O usuário deve pagar por um dos planos disponíveis, para assim obter acesso ao sistema;
+* O sistema deve ser implementado em forma de API;
+*
+
+### 7. Intervalos de Qualidade
+#### 7.1. Restrições de Implementação
+
+
+#### 7.2. Requisitos do Sistema
+O sistema poderá ser acessado por qualquer computador que possua um browser(Mozilla Firefox ou Google Chrome) e acesso a internet, compatível com os sistemas operacionais Linux, Windows ou Mac. E também por meio de um dispositivo móvel através de seu navegador.
+
+#### 7.3. Requisitos de _Design_
+O sistema deverá apresentar um visual intuitivo que facilite o acesso em tempo real e seja auto explicativo para o usuário.
+#### 7.4. Requisitos de Portabilidade
+O sistema será uma aplicação web, podendo ser executado tanto em computadores utilizando navegadores tais como Mozilla Firefox e Google Chrome, quanto em dispositivos móveis através do browser.
+#### 7.5. Requisitos de Confiabilidade
+O sistema deve se comprometer em não alterar os dados oferecidos pelo GitHub.
+#### 7.6. Requisitos de Privacidade
+O sistema deve garantir que os projetos serão acessados somente pelos usuários que o gerente permitir.
 
 
 
