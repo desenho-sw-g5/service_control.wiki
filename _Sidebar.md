@@ -16,8 +16,7 @@
     * [Temas de Investimento]()
     * [Product Backlog]()
     * [Release Backlog]()
-
-  * <b>[Documento de Visão](https://github.com/desenho-sw-g5/service_control/wiki/Documento-de-Vis%C3%A3o)</b>
+    * <b>[Documento de Visão](https://github.com/desenho-sw-g5/service_control/wiki/Documento-de-Vis%C3%A3o)</b>
 
 ## Políticas de Desenvolvimento
 * <b>[Folha de Estilo](https://github.com/desenho-sw-g5/service_control/wiki/Folha-de-Estilo)</b>
