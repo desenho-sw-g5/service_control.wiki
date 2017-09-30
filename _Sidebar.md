@@ -8,7 +8,9 @@
 
 * <b>[Gerenciamento da Equipe](https://github.com/desenho-sw-g5/service_control/wiki/Gerenciamento-da-equipe)</b>
   * <b>[Plano de Riscos](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Riscos)</b>
-    * <b>[Riscos do Projeto](https://github.com/desenho-sw-g5/service_control/wiki/Riscos-do-Projeto)</b>
+
+    * [Riscos do Projeto](https://github.com/desenho-sw-g5/service_control/wiki/Riscos-do-Projeto)
+
   * <b>[Plano de Gerenciamento do Projeto](https://github.com/desenho-sw-g5/service_control/wiki/Plano-de-Gerenciamento-do-Projeto)</b>
 * <b>[Engenharia de Requisitos](https://github.com/desenho-sw-g5/service_control/wiki/Engenharia-de-Requisitos)</b>
   * <b>[Modelo de Entrevista](https://github.com/desenho-sw-g5/service_control/wiki/Modelo-de-Entrevista)</b>
@@ -16,7 +18,7 @@
     * [Temas de Investimento]()
     * [Product Backlog]()
     * [Release Backlog]()
-    * <b>[Documento de Visão](https://github.com/desenho-sw-g5/service_control/wiki/Documento-de-Vis%C3%A3o)</b>
+    * [Documento de Visão](https://github.com/desenho-sw-g5/service_control/wiki/Documento-de-Vis%C3%A3o)
 
 ## Políticas de Desenvolvimento
 * <b>[Folha de Estilo](https://github.com/desenho-sw-g5/service_control/wiki/Folha-de-Estilo)</b>
