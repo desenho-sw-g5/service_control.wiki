@@ -18,6 +18,8 @@
 * <b>[Folha de Estilo](https://github.com/desenho-sw-g5/service_control/wiki/Folha-de-Estilo)</b>
 * <b>[Política de Branches](https://github.com/desenho-sw-g5/service_control/wiki/Pol%C3%ADtica-de-Branches)</b>
 
+---
+
 # Sprints
 
 ## Sprint 0
