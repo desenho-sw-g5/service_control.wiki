@@ -63,16 +63,16 @@
 
 | ID | Se | por conta | o impacto será | Categoria EAR |
 |:--:|:--:|:---------:|:--------------:|:-------------:|
-| RN01 | o cliente não aprovar a solução | da inexperiência da equipe de desenvolvimento com a tecnologia | a não aprovação da solução. |Domínio da tecnologia |
-| RN02 | houver problemas na comunicação da equipe | da equipe ser numerosa | dificuldade no gerenciamento. | Comunicação |
-| RN03 | um membro da equipe desistir da disciplina | de motivos diversos | enfraquecimento do desempenho da equipe. | Recursos |
-| RN04 | um membro da equipe ficar ausente | de motivos diversos | enfraquecimento temporário do desempenho da equipe. | Recursos |
-| RN05 | o cliente mudar o escopo | de definição da disciplina | replanejamento do projeto. | Comunicação |
-| RN06 | as atividades não forem feitas| da falta de integração da equipe de desenvolvimento | atraso no cronograma. |Estimativas |
-| RN07 | a equipe não tiver domínio do código | da falta de experiência com a tecnologia | baixa produtividade. |Controle |
-| RN08 | a equipe não conseguir desenvolver a arquitetura | da complexidade da solução arquitetural | o produto não será entregue em conformidade com o planejamento. | Planejamento |
-| RN09 | O prazo ser reduzido | de decisões do corpo docente | O replanejamento do projeto | Recursos|
-| RN10 | A equipe não finalizar o software a tempo | Por falha de planejamento | Insatisfação do cliente | Planejamento|
+| RN01 | o cliente não aprovar a solução | Não atendeu as necessidades definidas pelo cliente nem as necessidades do mesmo. | Qualidade |
+| RN02 | houver problemas na comunicação da equipe | da equipe ser numerosa | dificuldade no gerenciamento. | Gerenciamento do projeto |
+| RN03 | um membro da equipe desistir da disciplina | de motivos diversos | enfraquecimento do desempenho da equipe. | Organizacionais |
+| RN04 | um membro da equipe ficar ausente | de motivos diversos | enfraquecimento temporário do desempenho da equipe. | Organizacionais |
+| RN05 | o cliente mudar o escopo | de definição da disciplina | replanejamento do projeto. | Externos |
+| RN06 | as atividades não forem feitas| da falta de integração da equipe de desenvolvimento | atraso no cronograma. |Técnicos |
+| RN07 | a equipe não tiver domínio do código | da falta de experiência com a tecnologia | baixa produtividade. |Técnico |
+| RN08 | a equipe não conseguir desenvolver a arquitetura | da complexidade da solução arquitetural | o produto não será entregue em conformidade com o planejamento. | Técnico |
+| RN09 | O prazo ser reduzido | de decisões do corpo docente | O replanejamento do projeto | Externos|
+| RN10 | A equipe não finalizar o software a tempo | Por falha de planejamento | Insatisfação do cliente | Técnico|
 
 ## Priorização e Ação
 
