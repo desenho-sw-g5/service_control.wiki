@@ -87,4 +87,4 @@
 |RN07|Alto|Baixa|Baixa|Mitigar|Matheus Bernardo|A equipe deve de forma empírica perceber essa deficiência em conhecimento|Separar atividades para a equipe inteira estudar|
 |RN08|Muito Alto|Baixa|Baixa|Prevenir|Alax |Ao decorrer do projeto identificar dificuldades analisar a arquitetura|Estudo e pareamento para disseminação das utilizadas garantindo o conhecimento dos membros|
 |RN09|Muito Alto|Média|Alta|Mitigar|Lucas |Verificar o andamento da disciplina, o plano de ensino e o calendário|Aceitar as mudanças e replanejar a equipe para atender os novos prazos|
-|RN10|Muito Alto|Média|Alta|Mitigar|Lucas |Verificar a entrega dos pacotes de trabalho definidos pela equipe de gerência para a sprint|Garantir a dispersão do conhecimento aplicando pareamento de forma objetiva e lúcida e evitar dívidas técnicas|
+|RN10|Muito Alto|Média|Alta|Mitigar|Lucas |Verificar a entrega dos pacotes de trabalho definidos pela equipe para a sprint|Garantir a dispersão do conhecimento aplicando pareamento de forma objetiva e lúcida e evitar dívidas técnicas|
