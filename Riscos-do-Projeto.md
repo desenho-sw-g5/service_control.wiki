@@ -79,7 +79,7 @@
 |ID|Impacto|Probabilidade|Prioridade|Estratégia|Responsável| Monitoramento |Resposta|
 |--- |--- |--- |--- |--- |--- |--- |--- |
 |RN01|Baixo|Baixa|Média|Prevenir|Lucas|Utilizando da disciplina de medição e análise, o time deve coletar métricas para monitorar a qualidade do produto| Realizar treinamentos com o time de desenvolvimento e ter um olhar atento as métricas coletadas e possivéis refatorações|
-|RN02|Médio|Baixa|Baixa|Mitigar|Matheus Richard|Verificar cronogramas e EVM durante o projeto, utilizar com sabedoria as reuniões semanais|Propor com cuidado as equipes de trabalho e incentivar uma comunicação mais rápida|
+|RN02|Médio|Baixa|Baixa|Mitigar|Matheus Richard|Verificar cronogramas e EVM durante o projeto, utilizar com sabedoria as reuniões semanais|Propor com cuidado as equipe de trabalho e incentivar uma comunicação mais rápida|
 |RN03|Alto|Muito baixa|Muito baixa|Aceitar|Thalisson |Verificar ausências de possíveis membros e verificar com a professora|A equipe deve agir de forma rápida e trabalhar para minimizar os danos acelerando a rotação do conhecimento|
 |RN04|Médio|Média|Baixa|Prevenir|Alax| Foi avisado a importância dessa disciplina e pedido que caso ocorra ausências que sejam avisadas com antecedência,será feito um acompanhamento dos membros durante o decorrer do projeto| GPP deve planejar mudanças no planejamento daquela iteração caso ocorra ausências temporárias|
 |RN05|Muito Alto|Baixa|Baixa|Aceitar|Matheus Richard |Utilizando das reuniões com o cliente e no decorrer do projeto nos momentos de validação, é monitorado a necessidade de mudanças no escopo|O time aceita essas mudanças e trabalha para ter respostas rápidas sem grande burocracia|
