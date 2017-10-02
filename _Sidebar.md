@@ -16,7 +16,7 @@
     * [Product Backlog]()
     * [Release Backlog]()
     * [Documento de Visão](https://github.com/desenho-sw-g5/service_control/wiki/Documento-de-Vis%C3%A3o)
-    * [i* - iStar]()
+    * [i* - iStar](https://github.com/desenho-sw-g5/service_control/wiki/i*---iStar)
 
 ## Políticas de Desenvolvimento
 * <b>[Folha de Estilo](https://github.com/desenho-sw-g5/service_control/wiki/Folha-de-Estilo)</b>
