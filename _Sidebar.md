@@ -25,7 +25,7 @@
 * <b>[Política de Branches](https://github.com/desenho-sw-g5/service_control/wiki/Pol%C3%ADtica-de-Branches)</b>
 
 
-## [Padrões Aplicados](https://github.com/desenho-sw-g5/service_control/wiki/Padr%C3%B5es-Aplicados)
+## Padrões Aplicados
 * <b>[GRASP](https://github.com/desenho-sw-g5/service_control/wiki/Padr%C3%B5es-Aplicados#grasp)
 * <b>[GoF](https://github.com/desenho-sw-g5/service_control/wiki/Padr%C3%B5es-Aplicados#gof)
 
