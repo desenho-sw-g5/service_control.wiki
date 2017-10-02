@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 18/08/2017 | 0.1| Criação do documento | Lucas Martins |
-12/08/2017 | 0.2| Criação do documento | Refatorando Documento |
+12/09/2017 | 0.2| Refatorando Documento | Matheus Richard |
 
 ------------------------------------
 
