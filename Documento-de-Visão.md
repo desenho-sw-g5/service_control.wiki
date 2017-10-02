@@ -120,7 +120,11 @@ O sistema terá a função de automatizar e fornecer suporte à atividades de em
 | --- | --- |
 | Software como serviço | Software fornecido por assinatura |
 | Assinatura de serviços personalizados | Software modularizado |
-|  |  |
+| Controle de Estoque | Controle de quatidade de produtos, entrada e saída em estoque |
+| Gestão de pessoas | Gestão de funcionários e permissões de acesso aos módulos |
+| Ponto de Venda (PDV) | Sistema de vendas e emissão de notas fiscais |
+| Publicidade em Redes Sociais | Serviço de publicidade e divulgação autimatizados em redes sociais |
+| Delivery | Serviços de solicitação e entrega de produtos em domicílio |
 
 
 ### 5. Recursos do Produto
@@ -129,8 +133,10 @@ O sistema terá a função de automatizar e fornecer suporte à atividades de em
 * Capacidade de obter software à demanda, através de módulos;
 * Gerenciar (adicionar/remover) módulos através de uma aplicação _core_;
 * Capacidade de pagamento do serviço contratado;
-* 
-* 
+* Gerenciamento de permissões de acesso aos usuários
+* Gerenciamento de estoque e vendas
+* Publicidade e vendas personalizadas
+* Gestão de funcionários
 
 ### 6. Restrições
 	
@@ -140,25 +146,24 @@ Para utilização do produto descrito neste documento, o usuário utilizará um 
 * O usuário deve dispor de um navegador;
 * O usuário deve pagar por um dos planos disponíveis, para assim obter acesso ao sistema;
 * O sistema deve ser implementado em forma de API;
-*
 
 ### 7. Intervalos de Qualidade
 #### 7.1. Restrições de Implementação
-
+A qualidade do código deve ser priorizada, possibilitando uma fácil manutenibilidade e reutilização de código. Além disso, a segurança deve ser um aspecto importante na implementação do sistema.
 
 #### 7.2. Requisitos do Sistema
 O sistema poderá ser acessado por qualquer computador que possua um browser(Mozilla Firefox ou Google Chrome) e acesso a internet, compatível com os sistemas operacionais Linux, Windows ou Mac. E também por meio de um dispositivo móvel através de seu navegador.
 
 #### 7.3. Requisitos de _Design_
-O sistema deverá apresentar um visual intuitivo que facilite o acesso em tempo real e seja auto explicativo para o usuário.
+O sistema deverá apresentar um visual intuitivo que facilite o acesso em tempo real e seja auto explicativo para o usuário. Além disso, a interface deve fornecer uma boa navegabilidade ao usuário.
+
 #### 7.4. Requisitos de Portabilidade
 O sistema será uma aplicação web, podendo ser executado tanto em computadores utilizando navegadores tais como Mozilla Firefox e Google Chrome, quanto em dispositivos móveis através do browser.
+
 #### 7.5. Requisitos de Confiabilidade
-O sistema deve se comprometer em não alterar os dados oferecidos pelo GitHub.
+O sistema deve garantir a consistência das transações e proteger os dados dos usuários.
+
 #### 7.6. Requisitos de Privacidade
 O sistema deve garantir que os projetos serão acessados somente pelos usuários que o gerente permitir.
-
-
-
 
 ***
