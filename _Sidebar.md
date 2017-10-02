@@ -2,6 +2,11 @@
 # Service Control Center
 ## <b>[Home](https://github.com/desenho-sw-g5/service_control/wiki)</b>
 
+## Políticas de Desenvolvimento
+* <b>[Folha de Estilo](https://github.com/desenho-sw-g5/service_control/wiki/Folha-de-Estilo)</b>
+* <b>[Política de Branches](https://github.com/desenho-sw-g5/service_control/wiki/Pol%C3%ADtica-de-Branches)</b>
+
+
 # Documentação
 
 * <b>[Metodologia](https://github.com/desenho-sw-g5/service_control/wiki/Metodologia)</b>
@@ -19,11 +24,6 @@
     * [Documento de Visão](https://github.com/desenho-sw-g5/service_control/wiki/Documento-de-Vis%C3%A3o)
     * [i* - iStar](https://github.com/desenho-sw-g5/service_control/wiki/i*---iStar)
 * <b>[Diagrama de classes](https://github.com/desenho-sw-g5/service_control/wiki/Diagrama-de-classes)</b>
-
-## Políticas de Desenvolvimento
-* <b>[Folha de Estilo](https://github.com/desenho-sw-g5/service_control/wiki/Folha-de-Estilo)</b>
-* <b>[Política de Branches](https://github.com/desenho-sw-g5/service_control/wiki/Pol%C3%ADtica-de-Branches)</b>
-
 
 ## Padrões Aplicados
 * <b>[GRASP](https://github.com/desenho-sw-g5/service_control/wiki/Padr%C3%B5es-Aplicados#grasp)
