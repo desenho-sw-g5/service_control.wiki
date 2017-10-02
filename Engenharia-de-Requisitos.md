@@ -38,10 +38,6 @@ Tendo como base o conceito apresentado, poderemos ter a rastreabilidade dos requ
 
 onde # representa o respectivo indicador numérico.
 
-#  i* - iStar
-
-![](https://i.imgur.com/igVVdua.jpg)
-
 # Referências
 
 [1] PAETSCH, F. Requirements engineering in agile software development. p. 72, 2003.
