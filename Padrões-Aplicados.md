@@ -5,7 +5,7 @@ Este documento tem como objetivo apresentar os padrões GRASPs e GoFs aplicados 
 
 # 2. Padrões GRASP  
 
-Os padrões GRASPs aplicados foram creator, alta coesão, polimorfismo, indireção e invenção pura.  
+Os padrões GRASPs aplicados foram Creator, Alta Coesão, Controller, Polimorfismo, Baixo Acoplamento e Invenção pura.
 
 ## 2.1 Creator  
 
