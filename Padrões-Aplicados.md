@@ -32,6 +32,11 @@ Esse padrão é utilizado quando o comportamento dos objetos variam de acordo co
 
 ## 2.4 Baixo Acoplamento e Invenção Pura  
 
+O baixo acoplamento pode ser observado na utilização do padrão GoF Composite. A interface ViewVerification permite que sejam adicionadas quantas verificações novas forem necessárias, de e, ainda assim, uma verificação nova não afetará as anteriores, nem a classe ViewVerificator.
+
+![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
+
+É importante notar, também, que há a utilização do padrão Invenção Pura pela utilização da interface ViewVerification.  
 
 ## 2.5. Controller
 Este padrão é utilizado para atribuir a responsabilidade de manipular os eventos de sistema para uma classe que não seja de interface de usuário. Apesar de não possuir uma camada específica para isso, este papel é aplicado pelo próprio framework - o maquinário que envia uma requisição para a “view” apropriada, de acordo com a configuração de URL do Django.
