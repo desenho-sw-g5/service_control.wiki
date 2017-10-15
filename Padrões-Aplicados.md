@@ -26,7 +26,9 @@ Um projeto com Alta Coesão mantém seus objetos bem focados, com propósitos cl
 
 ## 2.3 Polimorfismo  
 
-Esse padrão é utilizado quando o comportamento dos objetos variam de acordo com seu tipo. No projeto essa situação ocorre no momento de validar o acesso do usuário, em que é necessário verificar se o mesmo está logado no sistema e se tem acesso ao módulo que está tentando acessar. Para resolver esse problema foi criado uma interface que define o método _verify_. Esse método é sobrescrito pelas classes LoginRequiredVerification e ModuleAcessVerification, causando o polimorfismo.  
+Esse padrão é utilizado quando o comportamento dos objetos variam de acordo com seu tipo. No projeto essa situação ocorre no momento de validar o acesso do usuário, em que é necessário verificar se o mesmo está logado no sistema e se tem acesso ao módulo que está tentando acessar. Para resolver esse problema foi criado uma interface que define o método _verify_. Esse método é sobrescrito pelas classes ViewVerificator, LoginRequiredVerification e ModuleAcessVerification, causando o polimorfismo.
+![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
+
 
 ## 2.4 Indireção e Invenção Pura  
 
