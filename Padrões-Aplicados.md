@@ -10,6 +10,8 @@ Os padrões GRASPs aplicados foram creator, alta coesão, polimorfismo, indireç
 ## 2.1 Creator  
 
 O padrão Creator diz que esse deve ser atribuído a uma dada classe B a criação de uma instância de uma classe A se B é uma composição de A. Tal situação ocorre nas classes Profile e ProfileSerializer, que são composições de User e UserSerializer, respectivamente.  
+![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/Creator.png)
+
 
 ## 2.2 Alta Coesão  
 
