@@ -13,8 +13,13 @@ O padrão Creator diz que esse deve ser atribuído a uma dada classe B a criaç�
 
 ## 2.2 Alta Coesão  
 
-Um projeto com Alta Coesão mantém seus objetos bem focados, com propósitos claros e gerenciáveis. Este padrão grasp pode ser percebido pela própria arquitetura do sistema. O framework Django utiliza-se da arquitetura MVT (Model-View-Template), deixando separad
+Um projeto com Alta Coesão mantém seus objetos bem focados, com propósitos claros e gerenciáveis. Este padrão grasp pode ser percebido pela própria arquitetura do sistema. O framework Django utiliza-se da arquitetura MVT (Model-View-Template), explicitada a seguir.
 
+* **Model:** Funcionam assim como as models do MVC. São a camada de abstração para a estruturação e manipulação das informações. Além disso, facilitam a comunicação com o banco de dados. 
+* **View:** A camada View é responsável pela implementação das regras de apresentação e negócio do nosso sistema.
+* **Template:** Templates é a camada que retorna a visão para o usuário do programa. Essa camada é composta por, HTML,CSS, javascript e etc.
+
+É importante ressaltar que no Django o papel da Controller é realizado pelo próprio framework.
 ![Django - MVT](https://www.tutorialspoint.com/django/images/django_mvc_mvt_pattern.jpg)
 
 ## 2.3 Polimorfismo  
