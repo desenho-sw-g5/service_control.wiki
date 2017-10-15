@@ -32,9 +32,8 @@ A Indireção é usada para distribuir responsabilidades entre objetos de modo a
 O uso da Invenção Pura se dá ao fato da utilização da indireção, já que para utilizar este último, obrigatoriamente, deve ser aplicado a invenção pura.
 
 ## 2.5. Controller
-Este padrão 
+Este padrão é utilizado para atribuir a responsabilidade de manipular os eventos de sistema para uma classe que não seja de interface de usuário. Apesar de não possuir uma camada específica para isso, este papel é aplicado pelo próprio framework - o maquinário que envia uma requisição para a “view” apropriada, de acordo com a configuração de URL do Django.
 
- 
 # 3. Padrões GoF
 ## 3.1 Decorator
 
