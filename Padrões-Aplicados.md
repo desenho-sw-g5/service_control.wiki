@@ -24,16 +24,14 @@ Um projeto com Alta Coesão mantém seus objetos bem focados, com propósitos cl
 É importante ressaltar que no Django o papel da Controller é realizado pelo próprio framework.
 ![Django - MVT](https://www.tutorialspoint.com/django/images/django_mvc_mvt_pattern.jpg)
 
-## 2.3 Polimorfismo  
+## 2.3 Polimorfismo
 
 Esse padrão é utilizado quando o comportamento dos objetos variam de acordo com seu tipo. No projeto essa situação ocorre no momento de validar o acesso do usuário, em que é necessário verificar se o mesmo está logado no sistema e se tem acesso ao módulo que está tentando acessar. Para resolver esse problema foi criado uma interface que define o método _verify_. Esse método é sobrescrito pelas classes ViewVerificator, LoginRequiredVerification e ModuleAcessVerification, causando o polimorfismo.
 ![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
 
 
-## 2.4 Indireção e Invenção Pura  
+## 2.4 Baixo Acoplamento e Invenção Pura  
 
-A Indireção é usada para distribuir responsabilidades entre objetos de modo a evitar acoplamento entre direto entre dois ou mais objetos. Esse padrão é visto quando a classe ViewVerificationsDecorator usa a interface ViewVerification para fazer as validações de acesso do usuário.  
-O uso da Invenção Pura se dá ao fato da utilização da indireção, já que para utilizar este último, obrigatoriamente, deve ser aplicado a invenção pura.
 
 ## 2.5. Controller
 Este padrão é utilizado para atribuir a responsabilidade de manipular os eventos de sistema para uma classe que não seja de interface de usuário. Apesar de não possuir uma camada específica para isso, este papel é aplicado pelo próprio framework - o maquinário que envia uma requisição para a “view” apropriada, de acordo com a configuração de URL do Django.
