@@ -79,7 +79,11 @@ O padrão de projeto Decorator foi utilizado para
 ![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
 
 ## 3.3 Facade
-O framework Django utiliza-se de um arquivo chamado _urls.py_ para fazer a toda gerência das rotas do projeto. Dessa forma, este arquivo é uma fachada para o gerenciamento das rotas. 
+### Aplicação
+O framework Django utiliza-se de um arquivo chamado _urls.py_ para fazer a toda gerência das rotas do projeto. Dessa forma, este arquivo é uma fachada para o gerenciamento das rotas.
+ 
+### Onde Pode Ser Encontrado
+Pode-se observar este padrão nos arquivos _urls.py_.
 
 ## 3.4 Template Method
 
