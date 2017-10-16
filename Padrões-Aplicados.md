@@ -68,7 +68,7 @@ Este padrão é utilizado para atribuir a responsabilidade de manipular os event
 ## 3.1 Decorator
 
 ## 3.2 Composite
-
+![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
 ## 3.3 Facade
 
 ## 3.4 Template Method
