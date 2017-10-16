@@ -19,11 +19,11 @@
 
     3.2. [Facade](#32-facade)
 
-    3.3. [Composite](#33-composite)
+    3.3. [Template Method](#33-template-method)
+    
+    3.4. [Composite](#34-composite)
 
-    3.4. [Template Method](#34-template-method)
-
-    3.5. [Composite](#35-composite)
+    3.5. [](#35-composite)
 
 # 1. Introdução
 
