@@ -17,11 +17,11 @@
 
     3.1. [Decorator](#31-decorator)
 
-    3.2. [Composite](#32-composite)
+    3.2. [Facade](#32-facade)
 
-    3.3. [Facade](#33-facade)
+    3.3. [Composite](#33-composite)
 
-    3.4. [Composite](#34-composite)
+    3.4. [Template Method](#34-template-method)
 
     3.5. [Composite](#35-composite)
 
@@ -75,16 +75,16 @@ Este padrão é utilizado para atribuir a responsabilidade de manipular os event
 O padrão de projeto Decorator foi utilizado para
 ![Decorator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/decorator.png)
 
-## 3.2 Composite
-![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
-
-## 3.3 Facade
+## 3.2 Facade
 ### Aplicação
 O framework Django utiliza-se de um arquivo chamado _urls.py_ para fazer a toda gerência das rotas do projeto. Dessa forma, este arquivo é uma fachada para o gerenciamento das rotas.
  
 ### Onde Pode Ser Encontrado
 Pode-se observar este padrão nos arquivos _urls.py_. Dentro do Django, cada app possui um arquivo _urls.py_, e há, ainda, um arquivo externo que gerencia as urls de cada app.
 
-## 3.4 Template Method
+## 3.3 Template Method
+
+## 3.4 Composite
+![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
 
 ## 3.5 Factory Method
