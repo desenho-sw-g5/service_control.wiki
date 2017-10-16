@@ -31,8 +31,10 @@
 
 ---
 
-# Sprints
+# Releases
+* <b>[Release 1]()</b>
 
+# Sprints
 ## Sprint 0
 * <b>[Planejamento]()</b>
 * <b>[Revisão/Restrospectiva]()</b>
