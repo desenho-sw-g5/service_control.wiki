@@ -67,5 +67,8 @@ Este padrão é utilizado para atribuir a responsabilidade de manipular os event
 # 3. Padrões GoF
 ## 3.1 Decorator
 
-
 ## 3.2 Composite
+
+## 3.3 Facade
+
+## 3.4 Template Method
