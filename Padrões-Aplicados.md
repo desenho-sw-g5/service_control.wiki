@@ -83,6 +83,11 @@ O framework Django utiliza-se de um arquivo chamado _urls.py_ para fazer a toda 
 Pode-se observar este padrão nos arquivos _urls.py_. Dentro do Django, cada app possui um arquivo _urls.py_, e há, ainda, um arquivo externo que gerencia as urls de cada app.
 
 ## 3.3 Template Method
+### Aplicação
+Utilizando-se das Class Based Views, do próprio framework Django, implementa-se o padrão Template Method. Ressalta-se, entretanto, que o padrão não é implementado completamente em sua forma purista, pois permite que os desenvolvedores sobrescrevam o método template.
+
+### Onde Pode Ser Encontrado
+Pode ser encontrado nas views de ProfileList e ProfileDetail. O método template é chamado nos arquivos _urls.py_, em cada app.
 
 ## 3.4 Composite
 ![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
