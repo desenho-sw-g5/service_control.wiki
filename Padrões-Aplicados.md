@@ -45,6 +45,8 @@ Um projeto com Alta Coesão mantém seus objetos bem focados, com propósitos cl
 É importante ressaltar que no Django o papel da Controller é realizado pelo próprio framework.
 ![Django - MVT](https://www.tutorialspoint.com/django/images/django_mvc_mvt_pattern.jpg)
 
+Além disso, pode-se ver este padrão aplicado nas classes Profile e User. Enquanto a classe User se trata da autorização User fornecida pelo Django, a classe Profile trata-se de um perfil próprio do software.
+
 ## 2.3 Polimorfismo
 
 Esse padrão é utilizado quando o comportamento dos objetos variam de acordo com seu tipo. No projeto essa situação ocorre no momento de validar o acesso do usuário, em que é necessário verificar se o mesmo está logado no sistema e se tem acesso ao módulo que está tentando acessar. Para resolver esse problema foi criado uma interface que define o método _verify_. Esse método é sobrescrito pelas classes ViewVerificator, LoginRequiredVerification e ModuleAcessVerification, causando o polimorfismo.
