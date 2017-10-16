@@ -17,10 +17,10 @@
 * <b>[Engenharia de Requisitos](https://github.com/desenho-sw-g5/service_control/wiki/Engenharia-de-Requisitos)</b>
   * <b>[Modelo de Entrevista](https://github.com/desenho-sw-g5/service_control/wiki/Modelo-de-Entrevista)</b>
   * <b>[Rastreabilidade de Requisitos](https://github.com/desenho-sw-g5/service_control/wiki/Rastreabilidade-de-Requisitos)</b>
-    * [Temas de Investimento](https://docs.google.com/spreadsheets/d/1OWsV8w2w20XzYijGbtvsKBl7X93P7X532UOXejkkQUY/edit#gid=0)
-    * [Épicos](https://docs.google.com/spreadsheets/d/1OWsV8w2w20XzYijGbtvsKBl7X93P7X532UOXejkkQUY/edit#gid=2139881497)
-    * [Features](https://docs.google.com/spreadsheets/d/1OWsV8w2w20XzYijGbtvsKBl7X93P7X532UOXejkkQUY/edit#gid=47463724)
-    * [User Stories](https://docs.google.com/spreadsheets/d/1OWsV8w2w20XzYijGbtvsKBl7X93P7X532UOXejkkQUY/edit#gid=725276960)
+    * [Temas de Investimento](https://docs.google.com/spreadsheets/d/1OWsV8w2w20XzYijGbtvsKBl7X93P7X532UOXejkkQUY/edit?usp=sharing)
+    * [Épicos](https://docs.google.com/spreadsheets/d/1OWsV8w2w20XzYijGbtvsKBl7X93P7X532UOXejkkQUY/edit?usp=sharing)
+    * [Features](https://docs.google.com/spreadsheets/d/1OWsV8w2w20XzYijGbtvsKBl7X93P7X532UOXejkkQUY/edit?usp=sharing)
+    * [User Stories](https://docs.google.com/spreadsheets/d/1OWsV8w2w20XzYijGbtvsKBl7X93P7X532UOXejkkQUY/edit?usp=sharing)
     * [Documento de Visão](https://github.com/desenho-sw-g5/service_control/wiki/Documento-de-Vis%C3%A3o)
     * [i* - iStar](https://github.com/desenho-sw-g5/service_control/wiki/i*---iStar)
 * <b>[Diagrama de classes](https://github.com/desenho-sw-g5/service_control/wiki/Diagrama-de-classes)</b>
