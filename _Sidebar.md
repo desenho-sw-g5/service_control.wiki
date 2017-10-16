@@ -26,7 +26,7 @@
 * <b>[Diagrama de classes](https://github.com/desenho-sw-g5/service_control/wiki/Diagrama-de-classes)</b>
 
 ## Padrões Aplicados
-* <b>[GRASP](https://github.com/desenho-sw-g5/service_control/wiki/Padr%C3%B5es-Aplicados#3-padr%C3%B5es-gof)
+* <b>[GRASP](https://github.com/desenho-sw-g5/service_control/wiki/Padr%C3%B5es-Aplicados#2-padr%C3%B5es-grasp)
 * <b>[GoF](https://github.com/desenho-sw-g5/service_control/wiki/Padr%C3%B5es-Aplicados#3-padr%C3%B5es-gof)
 
 ---
