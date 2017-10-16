@@ -19,7 +19,7 @@
 
     3.2. [Composite](#32-composite)
 
-    3.3. [Composite](#33-composite)
+    3.3. [Composite](#33-facade)
 
     3.4. [Composite](#34-composite)
 
@@ -79,6 +79,7 @@ O padrão de projeto Decorator foi utilizado para
 ![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
 
 ## 3.3 Facade
+O framework Django utiliza-se de um arquivo chamado _urls.py_ para fazer a toda gerência das rotas do projeto. Dessa forma, este arquivo é uma fachada para o gerenciamento das rotas. 
 
 ## 3.4 Template Method
 
