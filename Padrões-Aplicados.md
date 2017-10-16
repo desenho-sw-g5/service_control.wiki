@@ -19,7 +19,7 @@
 
     3.2. [Composite](#32-composite)
 
-    3.3. [Composite](#33-facade)
+    3.3. [Facade](#33-facade)
 
     3.4. [Composite](#34-composite)
 
