@@ -72,7 +72,11 @@ Este padrão é utilizado para atribuir a responsabilidade de manipular os event
 
 # 3. Padrões GoF
 ## 3.1 Decorator
+### Aplicação
 O padrão de projeto Decorator foi utilizado para
+
+### Onde Pode Ser Encontrado
+
 ![Decorator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/decorator.png)
 
 ## 3.2 Facade
@@ -90,6 +94,10 @@ Utilizando-se das Class Based Views, do próprio framework Django, implementa-se
 Pode ser encontrado nas views de ProfileList e ProfileDetail. O método template é chamado nos arquivos _urls.py_, em cada app.
 
 ## 3.4 Composite
+### Aplicação
+
+### Onde Pode Ser Encontrado
+
 ![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
 
 ## 3.5 Factory Method
