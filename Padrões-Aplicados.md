@@ -19,6 +19,12 @@
 
     3.2. [Composite](#32-composite)
 
+    3.3. [Composite](#33-composite)
+
+    3.4. [Composite](#34-composite)
+
+    3.5. [Composite](#35-composite)
+
 # 1. Introdução
 
 Este documento tem como objetivo apresentar os padrões GRASPs e GoFs aplicados no projeto. Na Imagem 01 é mostrado o diagrama de classes do projeto.  
@@ -66,9 +72,12 @@ Este padrão é utilizado para atribuir a responsabilidade de manipular os event
 
 # 3. Padrões GoF
 ## 3.1 Decorator
+O padrão de projeto Decorator foi utilizado para
+![Decorator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/decorator.png)
 
 ## 3.2 Composite
 ![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
+
 ## 3.3 Facade
 
 ## 3.4 Template Method
