@@ -142,6 +142,21 @@ Pode ser encontrado nas views de ProfileList e ProfileDetail. O método template
 ## 3.4 Composite
 ### Aplicação
 
+Na aplicação, optou-se por usar do padrão composite para as validações aplicadas
+em cada módulo. Onde cada verificação fica sendo uma folha do composite, o
+decorator instância um "Component", a adiciona nele as verificações que lhe foram
+atribuidas nas definições de urls e executa o verify do "Component" para saber
+se o usuário tem acesso a página solicitada.
+
+Internamente, o "Component" do composite percorre as verificações e
+retorna verdadeiro(se todas passaram) ou falso(se pelo menos uma validação falhar).
+Caso o decorator recebe verdadeiro do composite ele segue o fluxo normal do Django,
+devolvendo ao usuário a view referente a página solicitada, caso contrario, o
+decorator redireciona o usuário a uma página 404. Por questões de segurança é melhor
+dizer ao usuário que a pagina não foi encontrada do que simplimente dizer que ele não
+tem permissão, assim evitando que o usuário tente burlar o sistema para ter o acesso
+que lhe foi negado.
+
 ### Onde Pode Ser Encontrado
 
 ![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
