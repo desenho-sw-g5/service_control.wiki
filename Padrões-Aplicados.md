@@ -160,5 +160,3 @@ que lhe foi negado.
 ### Onde Pode Ser Encontrado
 
 ![Creator](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/polimorf.png)
-
-## 3.5 Factory Method
