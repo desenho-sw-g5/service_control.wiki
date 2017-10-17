@@ -23,8 +23,6 @@
 
     3.4. [Composite](#34-composite)
 
-    3.5. [](#35-composite)
-
 # 1. Introdução
 
 Este documento tem como objetivo apresentar os padrões GRASPs e GoFs aplicados no projeto. Na Imagem 01 é mostrado o diagrama de classes do projeto.
