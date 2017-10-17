@@ -51,3 +51,6 @@
 ## Sprint 3
 * <b>[Planejamento](https://github.com/desenho-sw-g5/service_control/wiki/Planejamento-da-Sprint-03)</b>
 * <b>[Revisão/Restrospectiva](https://github.com/desenho-sw-g5/service_control/wiki/Revis%C3%A3o-da-Sprint-03)</b>
+
+## Sprint 4
+* <b>[Planejamento]()</b>
