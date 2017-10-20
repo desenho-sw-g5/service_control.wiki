@@ -18,4 +18,4 @@ Esta sprint tem como objetivo validar inicialmente algumas ideias arquiteturais,
 * <b>TS_03: Refatoração do Documento de Visão/Riscos</b> Pareamento 1
 * <b>US_09: Cadastro de Administrador</b> Pareamento 3
 * <b>US_10: Cadastro de Usuário</b> Pareamento 3
-* <b>US_11: Edição de Perfil</b> Pareamento 3
+* <b>US_13: Edição de Perfil</b> Pareamento 3
