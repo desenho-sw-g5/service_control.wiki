@@ -1,14 +1,13 @@
 # Revisão da Sprint 03
-## Introdução
 
-O objetivo dessa sprint foi a 
- 
 ## Pontos Positivos
+* Refatoração da wiki e documentação dos padrões
+* Histórias concluídas
 
 ## Pontos Negativos
-
-* Dois membros trancaram a disciplina;
+* Dois Membros deixaram a disciplina
+* Release incompleta
 
 ## Melhorias
-
-* Realocar o trabalho para o novo tamanho do time;
+* Alocar melhor atividades para o novo tamanho do time
+* Disseminar melhor o conhecimento entre os membros da equipe
