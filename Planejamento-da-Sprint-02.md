@@ -12,5 +12,6 @@
 * Refatorar documento de visão - **pareamento 01**
 * Documentar formalmente épicos e features - **pareamento 01**
 * Testar cadastro de usuário - **pareamento 02**
+* **US_11** - **pareamento 02**
 * **US_12** - **pareamento 02**
-* **US_13** - **pareamento 02**
+
