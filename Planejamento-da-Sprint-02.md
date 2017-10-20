@@ -4,7 +4,7 @@
 * **Pareamento 02:** Fábio e Richard
 * **Pareamento 03:** Lucas e Hugo
 ## Papéis da Sprint
-* **Scrum Master alocado para esta sprint:** Thalisson Melo
+* **Scrum Master alocado para esta sprint:** Matheus Richard
 * **Product Owner alocado para esta sprint:** Lucas Martins
 ## Atividades Planejadas
 * Documentar a arquitetura inicial - **pareamento 02**
