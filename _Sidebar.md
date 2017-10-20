@@ -33,7 +33,7 @@
 ---
 
 # Releases
-* <b>[Release 1]()</b>
+* <b>[Release 1](https://github.com/desenho-sw-g5/service_control/wiki/Release-01)</b>
 
 # Sprints
 ## Sprint 0
