@@ -27,13 +27,6 @@ O Service Control Center é um framework para a gestão de módulos sob demanda.
 Este framework é construído utilizando a linguagem de programação [Python](https://www.python.org/), utilizando-se o [Virtual Env](https://virtualenv.pypa.io/en/stable/) para criar ambientes isolados.
 ![](http://blog.aeguana.com/wp-content/uploads/2015/06/python-virtualenv.jpg)
 
-Além disso, é utilizado o framework de desenvolvimento web [Django](https://www.djangoproject.com/).
-
-
-
-<img src="https://www.fullstackpython.com/img/logos/django.png" width="700px"/>
-
-
 
 ### 1.2.2 Tipo de Framework
 O Service Control Center caracteriza-se como um framework _caixa cinza_. O que isso quer dizer? Quer dizer que ele possui elementos de frameworks _caixa branca_ (_white box_) e _caixa preta_ (_black box_).
