@@ -1,4 +1,4 @@
-
+![SCC](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/scc.png)
 ***
 # Service Control Center
 ## Políticas de Desenvolvimento

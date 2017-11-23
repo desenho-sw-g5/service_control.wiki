@@ -1,3 +1,5 @@
+![SCC](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/scc.png)
+
 # Bem vindo ao Service Control Center
 ## O que é o Service Control Center?
 <explicar em linhas gerais>
