@@ -1,10 +1,11 @@
 # Bem vindo ao Service Control Center
-## O que é o Service Control Center?
-<explicar em linhas gerais>
+## O que é?
+O Service Control Center é um framework para a gestão de módulos sob demanda.
 
 ## Como isso funciona?
-<mostrar tecnologias>
-Tecnologias: Python3.5, virtualenv, django, 
+### Linguagens
+Este framework é construído utilizando a linguagem de programação Python, utilizando-se do framework de desenvolvimento web Django.
+
 <Mostrar diagrama de classe>
 <Mostrar diagrama de pacotes>
 
@@ -29,7 +30,7 @@ $ source nome_do_ambiente/bin/activate
 
 Vá para a raiz do projeto e instale as dependências necessárias.
 ```
-pip install -r requirements/dev.txt
+$ pip install -r requirements/dev.txt
 ```
 
 
