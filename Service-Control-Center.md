@@ -1,16 +1,37 @@
-![SCC](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/scc.png)
-
 # Bem vindo ao Service Control Center
 ## O que é o Service Control Center?
 <explicar em linhas gerais>
 
 ## Como isso funciona?
 <mostrar tecnologias>
+Tecnologias: Python3.5, virtualenv, django, 
 <Mostrar diagrama de classe>
 <Mostrar diagrama de pacotes>
 
 # Getting Started
 ## Como instalar?
+Para começar, é necessário instalar o gerenciador de pacotes python PIP:
+```bash
+$ sudo apt-get install python-pip
+```
+
+Após isso, instale o virtualenv, para possibilitar a criação de ambientes isolados.
+```bash
+$ sudo pip install virtualenv
+```
+
+Crie um ambiente utilizando Python 3.5
+```
+$ virtualenv nome_do_ambiente -p /usr/bin/python3.5
+
+$ source nome_do_ambiente/bin/activate
+```
+
+Vá para a raiz do projeto e instale as dependências necessárias.
+```
+pip install -r requirements/dev.txt
+```
+
 
 ## Como instanciar?
 
