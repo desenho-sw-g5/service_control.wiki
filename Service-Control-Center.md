@@ -1,16 +1,17 @@
-# Bem vindo ao Service Control Center
-## O que é?
-O Service Control Center é um framework para a gestão de módulos sob demanda.
+# 1. Bem vindo ao Service Control Center
+## 1.1. O que é?
+O Service Control Center é um framework para a gestão de módulos sob demanda. Com ele será possível tornar seus apps "plugáveis", ou seja, você poderá "ligar" e "desligá-los" através de uma central de administração.
 
-## Como isso funciona?
-### Linguagens
+
+## 1.2. Como isso funciona?
+### 1.2.1. Linguagens
 Este framework é construído utilizando a linguagem de programação Python, utilizando-se do framework de desenvolvimento web Django.
 
 <Mostrar diagrama de classe>
 <Mostrar diagrama de pacotes>
 
-# Getting Started
-## Como instalar?
+# 2. Getting Started
+## 2.1. Como instalar?
 Para começar, é necessário instalar o gerenciador de pacotes python PIP:
 ```bash
 $ sudo apt-get install python-pip
@@ -33,10 +34,9 @@ Vá para a raiz do projeto e instale as dependências necessárias.
 $ pip install -r requirements/dev.txt
 ```
 
+## 2.2. Como instanciar?
 
-## Como instanciar?
-
-## Status do Código
+## 2.3. Status do Código
 <p align="center">
 
 [![codebeat badge](https://codebeat.co/badges/403ef07c-c97d-4431-a326-fa5ffd58f980)](https://codebeat.co/projects/github-com-desenho-sw-g5-service_control-master)
@@ -45,5 +45,5 @@ $ pip install -r requirements/dev.txt
 
 </p>
 
-## Licença
+## 2.4. Licença
 O Service Control Center é lançado sob a [licença MIT](https://opensource.org/licenses/MIT). Isto significa que o código fonte pode ser lido, baixado, modificado, redistribuído sem problema algum!
