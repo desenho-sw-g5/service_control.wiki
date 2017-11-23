@@ -1,3 +1,14 @@
+# Sumário
+
+1. [Bem Vindo ao Service Control Center](#1-bem-vindo-ao-service-control-center)
+
+2. [Getting Started](#2-getting-started)
+
+3. [Status do Código](#3-status-do-código)
+
+4. [Licença](#4-licença)
+
+
 # 1. Bem vindo ao Service Control Center
 ## 1.1. O que é?
 O Service Control Center é um framework para a gestão de módulos sob demanda. Com ele será possível tornar seus apps "plugáveis", ou seja, você poderá "ligar" e "desligá-los" através de uma central de administração.
