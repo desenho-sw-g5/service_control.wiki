@@ -36,9 +36,18 @@ Além disso, é utilizado o framework de desenvolvimento web [Django](https://ww
 
 
 ### 1.2.2 Tipo de Framework
+O Service Control Center caracteriza-se como um framework _caixa cinza_. O que isso quer dizer? Quer dizer que ele possui elementos de frameworks _caixa branca_ (_white box_) e _caixa preta_ (_black box_).
+
+Framework do tipo caixa branca requerem que o usuário entenda os componentes internos do framework para usá-lo efetivamente. O comportamento, nesse caso, é estendido através da criação de subclasses, utilizando-se da herança.
+Isso pode ser observado *[D E S C R E V E R   P A R T E   D O   S O F T W A R E   Q U E   U S A]*
+
+Por outro lado, um framework do tipo caixa preta não exige que o usuário compreenda profundamente seu funcionamento interno. *[D E S C R E V E R   P A R T E   D O   S O F T W A R E   Q U E   U S A]*
+
 ### 1.2.3. Spots
 #### 1.2.3.1 Hot Spots
 #### 1.2.3.2 Frozen Spots
+
+
 <Mostrar diagrama de classe>
 <Mostrar diagrama de pacotes>
 
