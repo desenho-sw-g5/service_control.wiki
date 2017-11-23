@@ -20,11 +20,7 @@
 
 # 1. Bem vindo ao Service Control Center
 ## 1.1. O que é?
-O Service Control Center é um framework para a gestão de módulos sob demanda. Com ele será possível tornar seus apps "plugáveis", ou seja, você poderá "ligar" e "desligá-los" através de uma central de administração.
-
-### 1.1.1 Tipo de Framework
-
-### 1.1.2. Spots
+O Service Control Center é um framework para a gestão de módulos sob demanda. Com ele será possível tornar seus apps "plugáveis", ou seja, você poderá "ligar" e "desligar" partes do seu sistema através de uma central de administração.
 
 ## 1.2. Como isso funciona?
 ### 1.2.1. Tecnologias
@@ -37,6 +33,12 @@ Além disso, é utilizado o framework de desenvolvimento web [Django](https://ww
 
 <img src="https://www.fullstackpython.com/img/logos/django.png" width="700px"/>
 
+
+
+### 1.2.2 Tipo de Framework
+### 1.2.3. Spots
+#### 1.2.3.1 Hot Spots
+#### 1.2.3.2 Frozen Spots
 <Mostrar diagrama de classe>
 <Mostrar diagrama de pacotes>
 
