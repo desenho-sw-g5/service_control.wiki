@@ -5,7 +5,14 @@ O Service Control Center é um framework para a gestão de módulos sob demanda.
 
 ## 1.2. Como isso funciona?
 ### 1.2.1. Linguagens
-Este framework é construído utilizando a linguagem de programação Python, utilizando-se do framework de desenvolvimento web Django.
+Este framework é construído utilizando a linguagem de programação [Python](https://www.python.org/), utilizando-se o [Virtual Env](https://virtualenv.pypa.io/en/stable/) para criar ambientes isolados.
+![](http://blog.aeguana.com/wp-content/uploads/2015/06/python-virtualenv.jpg)
+
+Além disso, é utilizado o framework de desenvolvimento web [Django](https://www.djangoproject.com/).
+
+
+
+<img src="https://www.fullstackpython.com/img/logos/django.png" width="700px"/>
 
 <Mostrar diagrama de classe>
 <Mostrar diagrama de pacotes>
@@ -36,7 +43,7 @@ $ pip install -r requirements/dev.txt
 
 ## 2.2. Como instanciar?
 
-## 2.3. Status do Código
+# 3. Status do Código
 <p align="center">
 
 [![codebeat badge](https://codebeat.co/badges/403ef07c-c97d-4431-a326-fa5ffd58f980)](https://codebeat.co/projects/github-com-desenho-sw-g5-service_control-master)
@@ -45,5 +52,5 @@ $ pip install -r requirements/dev.txt
 
 </p>
 
-## 2.4. Licença
+# 4. Licença
 O Service Control Center é lançado sob a [licença MIT](https://opensource.org/licenses/MIT). Isto significa que o código fonte pode ser lido, baixado, modificado, redistribuído sem problema algum!
