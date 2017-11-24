@@ -24,8 +24,8 @@ O Service Control Center é um framework para a gestão de módulos sob demanda.
 
 ## 1.2. Como isso funciona?
 ### 1.2.1. Tecnologias
-Este framework é construído utilizando a linguagem de programação [Python](https://www.python.org/), utilizando-se o [Virtual Env](https://virtualenv.pypa.io/en/stable/) para criar ambientes isolados.
-![](http://blog.aeguana.com/wp-content/uploads/2015/06/python-virtualenv.jpg)
+Este framework é construído utilizando a linguagem de programação [Python](https://www.python.org/).
+![](http://iuryt.github.io/images/pythonlogo.png)
 
 
 ### 1.2.2 Tipo de Framework
