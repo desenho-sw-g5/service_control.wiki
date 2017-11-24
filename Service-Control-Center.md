@@ -10,7 +10,7 @@
 
     2.1. [Como Instalar?](#21-como-instalar)
 
-    2.2. [Como Instanciar?](#22-como-instanciar)
+    2.2. [Como Utilizar?](#22-como-utilizar)
 
 
 3. [Status do Código](#3-status-do-código)
@@ -63,9 +63,19 @@ Após isso, instale o SCC.
 $ pip install module_control
 ```
 
-## 2.2. Como instanciar?
+## 2.2. Como Utilizar?
+Após instalar, implemente a interface _Module_ nas classes desejadas.
 
+```python
+class MinhaClasse(Module):
+  ...
+```
 
+Deve-se utilizar o TaskManager agora para "avisar" ao SCC que seu módulo foi criado;
+```bash
+$ mc_set_module caminho/para/o/meu/módulo
+```
+ 
 
 # 3. Status do Código
 <p align="center">
