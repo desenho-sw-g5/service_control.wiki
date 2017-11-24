@@ -27,6 +27,9 @@ O Service Control Center é um framework para a gestão de módulos sob demanda.
 Este framework é construído utilizando a linguagem de programação [Python](https://www.python.org/).
 ![](http://iuryt.github.io/images/pythonlogo.png)
 
+A distribuição, por sua vez, é dada por meio de um Python Index Package (PIP).
+![](https://www.twoscoops.co.uk/wp-content/uploads/2015/08/pip-logo.png)
+
 
 ### 1.2.2 Tipo de Framework
 O Service Control Center caracteriza-se como um framework _caixa cinza_. O que isso quer dizer? Quer dizer que ele possui elementos de frameworks _caixa branca_ (_white box_) e _caixa preta_ (_black box_).
