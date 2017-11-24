@@ -37,11 +37,15 @@ O Service Control Center caracteriza-se como um framework _caixa cinza_. O que i
 Framework do tipo caixa branca requerem que o usuário entenda os componentes internos do framework para usá-lo efetivamente. O comportamento, nesse caso, é estendido através da criação de subclasses, utilizando-se da herança.
 Isso pode ser observado *[D E S C R E V E R   P A R T E   D O   S O F T W A R E   Q U E   U S A]*
 
+![Hot Spots](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/classes.png)
+
 Por outro lado, um framework do tipo caixa preta não exige que o usuário compreenda profundamente seu funcionamento interno. *[D E S C R E V E R   P A R T E   D O   S O F T W A R E   Q U E   U S A]*
 
 ### 1.2.3. Spots
 #### 1.2.3.1 Hot Spots
+![Hot Spots](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/hot.png)
 #### 1.2.3.2 Frozen Spots
+![Frozen Spots](https://raw.githubusercontent.com/wiki/desenho-sw-g5/service_control/imagens/frozen.png)
 
 
 <Mostrar diagrama de classe>
