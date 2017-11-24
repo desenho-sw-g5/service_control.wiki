@@ -51,29 +51,21 @@ Por outro lado, um framework do tipo caixa preta não exige que o usuário compr
 
 # 2. Getting Started
 ## 2.1. Como instalar?
-Para começar, é necessário instalar o gerenciador de pacotes python PIP:
+Como o Service Control Center será distribuído através de pacotes PIP, sua instalação torna-se bastante simplificada.
+
+Para começar, é necessário instalar o gerenciador de pacotes python, PIP:
 ```bash
 $ sudo apt-get install python-pip
 ```
 
-Após isso, instale o virtualenv, para possibilitar a criação de ambientes isolados.
+Após isso, instale o SCC.
 ```bash
-$ sudo pip install virtualenv
-```
-
-Crie um ambiente utilizando Python 3.5
-```
-$ virtualenv nome_do_ambiente -p /usr/bin/python3.5
-
-$ source nome_do_ambiente/bin/activate
-```
-
-Vá para a raiz do projeto e instale as dependências necessárias.
-```
-$ pip install -r requirements/dev.txt
+$ pip install module_control
 ```
 
 ## 2.2. Como instanciar?
+
+
 
 # 3. Status do Código
 <p align="center">
