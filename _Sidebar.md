@@ -17,6 +17,11 @@
 * <b>[Como Contribuir?](https://github.com/desenho-sw-g5/service_control/blob/devel/CONTRIBUTING.md)</b>
 
 ### Arquitetura do Framework
+* <b>[Diagrama de Classes](https://github.com/desenho-sw-g5/service_control/wiki/Arquitetura-do-Framework#diagrama-de-classes)</b>
+* <b>[Diagrama de Sequência](https://github.com/desenho-sw-g5/service_control/wiki/Arquitetura-do-Framework#diagrama-de-sequ%C3%AAncia)</b>
+* <b>[Estilo Arquitetural](https://github.com/desenho-sw-g5/service_control/wiki/Arquitetura-do-Framework#estilo-arquitetural)</b>
+* <b>[Padrões de Projeto](https://github.com/desenho-sw-g5/service_control/wiki/Arquitetura-do-Framework#padr%C3%B5es-de-projeto)</b>
+
 ---
 # Trabalho 1
 * <b>[Artefatos](https://github.com/desenho-sw-g5/service_control/wiki/Trabalho-1)</b>
