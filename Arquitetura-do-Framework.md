@@ -5,7 +5,7 @@ A imagem abaixo representa o diagrama de classes do Service Control Central. O p
 * **ModuleControl:** Essa é a classe responsável pela gerência dos módulos em geral. Ela vai administrar a adição e remoção dos módulos e a as chamadas de métodos destes. 
 * **ModuleStore:** Esta classe é responsável pelo armazenamento dos módulos registrados nos sistema.
 * **Module (interface):** Esta é a interface que deve ser implementada para que os módulos sejam reconhecidos pelo sistema.
-* **TasksManager:** Esta classe é reponsável por 
+* **TasksManager:** Esta classe é responsável por atender as chamadas de adicionar/remover módulos através da linha de comando.
 * **SomeModule:** Está não é uma classe real do sistema. Ela apenas representa o que o usuário deve fazer com suas classes para que sejam reconhecidas como módulos. 
 
 # Diagrama de Sequência
