@@ -14,4 +14,8 @@ A imagem abaixo representa o diagrama de classes do Service Control Central. O p
 
 # Padrões de Projeto
 ## Grasp
+
 ## GoF
+### Singleton
+### Facade
+### _Observer_
