@@ -8,9 +8,6 @@ A imagem abaixo representa o diagrama de classes do Service Control Central. O p
 * **TasksManager:** Esta classe é responsável por atender as chamadas de adicionar/remover módulos através da linha de comando.
 * **SomeModule:** Está não é uma classe real do sistema. Ela apenas representa o que o usuário deve fazer com suas classes para que sejam reconhecidas como módulos. 
 
-# Diagrama de Sequência
-
-
 # Estilo Arquitetural
 
 ## Stand-Alone
