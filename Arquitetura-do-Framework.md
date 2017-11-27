@@ -16,6 +16,8 @@ A imagem abaixo representa o diagrama de classes do Service Control Central. O p
 ## Grasp
 
 ## GoF
+Dos padrões de projeto aplicados, destacamos os seguintes GoFs:
 ### Singleton
+
 ### Facade
 ### _Observer_
