@@ -13,3 +13,5 @@ A imagem abaixo representa o diagrama de classes do Service Control Central. O p
 # Estilo Arquitetural
 
 # Padrões de Projeto
+## Grasp
+## GoF
