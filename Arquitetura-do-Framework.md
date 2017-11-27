@@ -54,6 +54,6 @@ Utilizado na classe ModuleControl, pois este controlador deve ser um objeto úni
 
 A classe TaskManager é uma faixada que centraliza todas as atividades de interface com o usuário.
 
-### _Observer_
+### Observer
 
-A classe ModuleControl funciona como uma espécie de Observer, pois observa se os módulos possuem ou não determinados métodos. Esta classe não é um observer purista pois esta verificação não ocorre de forma automática.
+A classe ModuleControl funciona como uma espécie de Observer, pois observa se os módulos possuem ou não determinados métodos.
